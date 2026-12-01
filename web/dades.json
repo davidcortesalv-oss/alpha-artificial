@@ -11,7 +11,7 @@
     "dataInici": "2026-07-09",
     "dataActual": "2026-11-30",
     "font": "real",
-    "generat": "2026-11-30T14:11+00:00",
+    "generat": "2026-12-01T10:10+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -285,7 +285,7 @@
       9354.48,
       9318.09,
       9434.38,
-      9499.27
+      9486.51
     ],
     "gpt": [
       9979.75,
@@ -374,7 +374,7 @@
       9487.92,
       9432.52,
       9554.02,
-      9619.78
+      9650.35
     ],
     "gemini": [
       9982.74,
@@ -463,7 +463,7 @@
       8757.0,
       8794.56,
       8892.07,
-      8951.03
+      8854.66
     ],
     "deepseek": [
       9983.74,
@@ -552,7 +552,7 @@
       9318.15,
       9286.64,
       9386.05,
-      9447.42
+      9416.38
     ],
     "mistral": [
       9979.75,
@@ -641,7 +641,7 @@
       9864.51,
       9851.08,
       9979.21,
-      10040.43
+      10022.93
     ],
     "index": [
       10000.0,
@@ -730,7 +730,7 @@
       9997.96,
       9940.89,
       10111.27,
-      10180.86
+      10220.78
     ]
   },
   "decisions": {
@@ -14008,7 +14008,7 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "Després de vuit setmanes de reajustos constants, aquesta setmana opto per la quietud: la cartera ha rebotat amb força (+4.37%) i les notícies sobre l'estabilitz…"
       },
@@ -14018,7 +14018,7 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "(sense resposta: límit de peticions (429) (després de 6 intents))"
       },
@@ -14028,7 +14028,7 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig,…"
       },
@@ -14038,7 +14038,7 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redu…"
       },
@@ -14048,7 +14048,7 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
@@ -14070,34 +14070,34 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.58,
+      "volatilitat": 16.57,
       "max_caiguda": -10.95,
-      "sharpe": -0.8
+      "sharpe": -0.82
     },
     "gpt": {
-      "volatilitat": 21.63,
+      "volatilitat": 21.67,
       "max_caiguda": -14.33,
-      "sharpe": -0.39
+      "sharpe": -0.35
     },
     "gemini": {
-      "volatilitat": 20.86,
+      "volatilitat": 20.82,
       "max_caiguda": -17.16,
-      "sharpe": -1.43
+      "sharpe": -1.58
     },
     "deepseek": {
-      "volatilitat": 18.27,
+      "volatilitat": 18.24,
       "max_caiguda": -12.19,
-      "sharpe": -0.79
+      "sharpe": -0.85
     },
     "mistral": {
-      "volatilitat": 14.75,
+      "volatilitat": 14.73,
       "max_caiguda": -7.52,
-      "sharpe": 0.19
+      "sharpe": 0.16
     },
     "index": {
-      "volatilitat": 19.41,
+      "volatilitat": 19.46,
       "max_caiguda": -9.68,
-      "sharpe": 0.37
+      "sharpe": 0.42
     }
   },
   "comissions": {
