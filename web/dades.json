@@ -9,9 +9,9 @@
     "setmanes": 28,
     "setmanaActual": 28,
     "dataInici": "2026-07-09",
-    "dataActual": "2026-11-30",
+    "dataActual": "2026-12-02",
     "font": "real",
-    "generat": "2026-12-02T06:10+00:00",
+    "generat": "2026-12-02T17:01+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -103,7 +103,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
   ],
   "models": [
     {
@@ -285,7 +286,8 @@
       9354.48,
       9318.09,
       9434.38,
-      9486.51
+      9486.51,
+      9630.5
     ],
     "gpt": [
       9979.75,
@@ -374,7 +376,8 @@
       9487.92,
       9432.52,
       9554.02,
-      9650.35
+      9650.35,
+      9786.53
     ],
     "gemini": [
       9982.74,
@@ -463,7 +466,8 @@
       8757.0,
       8794.56,
       8892.07,
-      8854.66
+      8854.66,
+      9015.13
     ],
     "deepseek": [
       9983.74,
@@ -552,7 +556,8 @@
       9318.15,
       9286.64,
       9386.05,
-      9416.38
+      9416.38,
+      9529.86
     ],
     "mistral": [
       9979.75,
@@ -641,7 +646,8 @@
       9864.51,
       9851.08,
       9979.21,
-      10022.93
+      10022.93,
+      10168.22
     ],
     "index": [
       10000.0,
@@ -730,7 +736,8 @@
       9997.96,
       9940.89,
       10111.27,
-      10220.78
+      10220.78,
+      10383.29
     ]
   },
   "decisions": {
@@ -14008,7 +14015,7 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "Després de vuit setmanes de reajustos constants, aquesta setmana opto per la quietud: la cartera ha rebotat amb força (+4.37%) i les notícies sobre l'estabilitz…"
       },
@@ -14018,7 +14025,7 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "(sense resposta: límit de peticions (429) (després de 6 intents))"
       },
@@ -14028,7 +14035,7 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig,…"
       },
@@ -14038,7 +14045,7 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redu…"
       },
@@ -14048,7 +14055,7 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 28 · 2026-11-30",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
@@ -14070,34 +14077,34 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.57,
+      "volatilitat": 16.69,
       "max_caiguda": -10.95,
-      "sharpe": -0.82
+      "sharpe": -0.54
     },
     "gpt": {
-      "volatilitat": 21.67,
+      "volatilitat": 21.69,
       "max_caiguda": -14.33,
-      "sharpe": -0.35
+      "sharpe": -0.15
     },
     "gemini": {
-      "volatilitat": 20.82,
+      "volatilitat": 20.96,
       "max_caiguda": -17.16,
-      "sharpe": -1.58
+      "sharpe": -1.3
     },
     "deepseek": {
-      "volatilitat": 18.24,
+      "volatilitat": 18.26,
       "max_caiguda": -12.19,
-      "sharpe": -0.85
+      "sharpe": -0.65
     },
     "mistral": {
-      "volatilitat": 14.73,
+      "volatilitat": 14.85,
       "max_caiguda": -7.52,
-      "sharpe": 0.16
+      "sharpe": 0.44
     },
     "index": {
-      "volatilitat": 19.46,
+      "volatilitat": 19.53,
       "max_caiguda": -9.68,
-      "sharpe": 0.42
+      "sharpe": 0.65
     }
   },
   "comissions": {
