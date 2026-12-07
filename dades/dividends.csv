@@ -32,3 +32,7 @@ data_cobrament,data_pagament,model,ticker,import_eur
 2026-11-23,2026-11-18,mistral,CVX,0.0
 2026-11-23,2026-11-19,gemini,MSFT,1.93
 2026-11-23,2026-11-19,deepseek,MSFT,0.79
+2026-12-07,2026-12-02,gpt,NVDA,0.93
+2026-12-07,2026-12-02,deepseek,NVDA,0.0
+2026-12-07,2026-12-02,mistral,NVDA,0.16
+2026-12-07,2026-12-03,gemini,QCOM,2.57

@@ -255,3 +255,5 @@ data,setmana,model,vendre,comprar,import_eur
 2026-11-30,28,deepseek,BIL,QQQ,600.0
 2026-11-30,28,deepseek,BIL,XLV,700.0
 2026-11-30,28,deepseek,BIL,MSFT,300.0
+2026-12-07,29,deepseek,XLV,GLD,600.0
+2026-12-07,29,deepseek,MSFT,XLE,300.0

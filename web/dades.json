@@ -6,12 +6,12 @@
     "maxPesEtf": 0.4,
     "maxPesAccio": 0.2,
     "moneda": "EUR",
-    "setmanes": 28,
-    "setmanaActual": 28,
+    "setmanes": 29,
+    "setmanaActual": 29,
     "dataInici": "2026-07-09",
-    "dataActual": "2026-12-04",
+    "dataActual": "2026-12-07",
     "font": "real",
-    "generat": "2026-12-05T03:05+00:00",
+    "generat": "2026-12-07T14:02+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -106,7 +106,8 @@
     "2026-11-30",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "models": [
     {
@@ -291,7 +292,8 @@
       9486.51,
       9630.5,
       9666.08,
-      9635.13
+      9635.13,
+      9580.24
     ],
     "gpt": [
       9979.75,
@@ -383,7 +385,8 @@
       9650.35,
       9786.53,
       9821.84,
-      9689.0
+      9689.0,
+      9634.69
     ],
     "gemini": [
       9982.74,
@@ -475,7 +478,8 @@
       8854.66,
       9015.13,
       9015.8,
-      8967.06
+      8967.06,
+      8918.5
     ],
     "deepseek": [
       9983.74,
@@ -567,7 +571,8 @@
       9416.38,
       9529.86,
       9568.22,
-      9522.72
+      9522.72,
+      9466.65
     ],
     "mistral": [
       9979.75,
@@ -659,7 +664,8 @@
       10022.93,
       10168.22,
       10234.83,
-      10161.08
+      10161.08,
+      10103.38
     ],
     "index": [
       10000.0,
@@ -751,7 +757,8 @@
       10220.78,
       10383.29,
       10425.47,
-      10256.57
+      10256.57,
+      10198.1
     ]
   },
   "decisions": {
@@ -1342,6 +1349,23 @@
           12
         ],
         "lectura_noticies": "Els titulars indiquen que el 'AI trade' s'està estabilitzant i fins i tot repuntant després d'un mes brutal per a semiconductors i tecnologia (hedge funds tornant a comprar accions EUA per primer cop en quatre setmanes). Això recolza mantenir QQQ sense retallar-lo més, ja que la pitjor part de la correcció tecnològica sembla haver quedat enrere.",
+        "incidencia": false
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "nivell_risc": "moderat",
+        "confianca": 6,
+        "valor_cartera": 9580.24,
+        "rend_setmana": 0.85,
+        "justificacio": "Amb només 3 setmanes per al tancament del torneig, la prioritat és preservar el que s'ha recuperat (dues setmanes consecutives en positiu) i evitar moviments impulsius que generin costos sense una tesi clara. La cartera actual ja té una barreja prudent de renda variable diversificada, defensius de salut, renda fixa curta/mitjana i or com a cobertura. Les notícies sobre preocupació d'IA (8, 12) no aporten informació nova respecte al que ja vaig actuar fa setmanes retallant QQQ i SMH; la resta de titulars (ASML, Vistagen, IBM, crypto) no afecten cap posició de la cartera. Mantinc l'estratègia estable per protegir el capital de cara al tram final.",
+        "operacions": null,
+        "noticies_clau": [
+          8,
+          12
+        ],
+        "lectura_noticies": "L'OECD avisa que un possible sell-off d'IA podria llastar el creixement global, i els futurs de Nasdaq/S&P cauen per preocupacions d'IA abans de la reunió de la Fed; això reforça la meva cautela amb QQQ, però com que ja vaig retallar-lo fa dues setmanes (del 18% al 12.6%, ara al 12.9%) considero que l'exposició actual ja reflecteix aquest risc sense necessitat de vendre més i pagar comissions addicionals.",
         "incidencia": false
       }
     ],
@@ -2061,6 +2085,20 @@
         "confianca": 0,
         "valor_cartera": 9619.78,
         "rend_setmana": 5.63,
+        "justificacio": "(sense resposta: límit de peticions (429) (després de 6 intents))",
+        "operacions": null,
+        "noticies_clau": [],
+        "lectura_noticies": "",
+        "incidencia": true
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "nivell_risc": "—",
+        "confianca": 0,
+        "valor_cartera": 9634.69,
+        "rend_setmana": 0.15,
         "justificacio": "(sense resposta: límit de peticions (429) (després de 6 intents))",
         "operacions": null,
         "noticies_clau": [],
@@ -3156,6 +3194,23 @@
         ],
         "lectura_noticies": "Les notícies indiquen un rebot clar en les accions tecnològiques dels EUA i un renovat sentiment positiu al voltant del comerç d'Intel·ligència Artificial, després d'un mes volàtil. Això obre una finestra d'oportunitat per a inversions en aquest sector. La notícia sobre Amazon llançant aplicacions basades en IA per competir amb Microsoft és un factor negatiu directe per a la nostra posició en MSFT.",
         "incidencia": false
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "nivell_risc": "moderat",
+        "confianca": 6,
+        "valor_cartera": 8918.5,
+        "rend_setmana": -0.36,
+        "justificacio": "A tres setmanes del final, operar de manera massiva només afegiria costos de comissió (0,1%) sense una certesa clara de guanys extraordinaris. Prefereixo mantenir la cartera actual i deixar que els actius defensius i de qualitat capturin qualsevol rebote de final d'any.",
+        "operacions": null,
+        "noticies_clau": [
+          8,
+          12
+        ],
+        "lectura_noticies": "Els advertiments sobre correccions lligades a la IA i la caiguda dels futurs de Wall Street reflecteixen un ambient de cautela prèvia a la reunió de la Reserva Federal. No obstant això, no justifiquen una venda precipitada dels actius de qualitat que ja porto a llarg termini.",
+        "incidencia": false
       }
     ],
     "deepseek": [
@@ -3866,6 +3921,35 @@
         ],
         "lectura_noticies": "Els titulars [3,4,12] assenyalen que el Nasdaq i les tecnològiques estan rebotant després d'un mes dolent, i que el sentiment cap a la IA es recupera. El [6] diu que els hedge funds tornen a comprar accions EUA, senyal de confiança. El [7] mostra que la biotecnologia té catalitzadors forts (una biotecnològica puja un 68% per un fàrmac contra el càncer de pulmó). El [2] adverteix que el petroli pot tenir el primer declivi mensual des del juny, cosa que justifica no augmentar energia. El [9] apunta a possibles pujades de tipus al Japó, que podria afectar fluxos globals, i el [10] diu que Amazon ataca Microsoft amb aplicacions d'IA, un risc competitiu per a MSFT. En conjunt: el mercat borsari està en mode de recuperació, però la tecnologia té guanyadors i perdedors clars.",
         "incidencia": false
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "reajustar",
+        "nivell_risc": "moderat",
+        "confianca": 7,
+        "valor_cartera": 9466.65,
+        "rend_setmana": 0.2,
+        "justificacio": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
+        "operacions": [
+          {
+            "vendre": "XLV",
+            "comprar": "GLD",
+            "import": 600.0
+          },
+          {
+            "vendre": "MSFT",
+            "comprar": "XLE",
+            "import": 300.0
+          }
+        ],
+        "noticies_clau": [
+          8,
+          10,
+          12
+        ],
+        "lectura_noticies": "Els titulars 8 i 10 adverteixen que l'economia mundial té amortidors fràgils i que el deute de la IA podria desplaçar els bons governamentals, cosa que augmenta el risc d'una correcció en tecnologia i en renda fixa. El titular 12 indica que els futurs del Nasdaq i S&P 500 cauen per preocupacions sobre la IA abans de la reunió de la Fed, cosa que reforça la cautela sobre QQQ i MSFT. La resta de titulars són soroll o no afecten directament la meva cartera (ASML, IBM, Lilly, etc.).",
+        "incidencia": false
       }
     ],
     "mistral": [
@@ -4502,6 +4586,20 @@
         "noticies_clau": [],
         "lectura_noticies": "",
         "incidencia": true
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "nivell_risc": "—",
+        "confianca": 0,
+        "valor_cartera": 10103.38,
+        "rend_setmana": 0.63,
+        "justificacio": "(sense resposta: error HTTP 402 (402))",
+        "operacions": null,
+        "noticies_clau": [],
+        "lectura_noticies": "",
+        "incidencia": true
       }
     ]
   },
@@ -5110,6 +5208,22 @@
         "mantinguts": [],
         "operacions": [],
         "justificacio": "Després de vuit setmanes de reajustos constants, aquesta setmana opto per la quietud: la cartera ha rebotat amb força (+4.37%) i les notícies sobre l'estabilització del 'AI trade' donen suport a mantenir QQQ i SPY tal com estan, sense necessitat de retallar-los més com en setmanes anteriors. XLV continua sent el meu pilar defensiu-creixement (salut i biotecnologia tenen vent de cara amb notícies positives com la del fàrmac oncològic que supera Keytruda). Amb només 4 setmanes per al tancament del torneig, prefereixo no generar costos d'operació addicionals per moviments tàctics de poc recorregut i deixar que la cartera actual, ja diversificada entre renda variable, or i bons, treballi. Si el rebot tecnològic es confirma la setmana vinent amb més força, podria valorar retornar una mica de pes a QQQ/SPY, però avui no hi ha prou senyal per justificar el cost d'una operació.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
+        "resultat": 0.85
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "confianca": 6,
+        "nivell_risc": "moderat",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "Amb només 3 setmanes per al tancament del torneig, la prioritat és preservar el que s'ha recuperat (dues setmanes consecutives en positiu) i evitar moviments impulsius que generin costos sense una tesi clara. La cartera actual ja té una barreja prudent de renda variable diversificada, defensius de salut, renda fixa curta/mitjana i or com a cobertura. Les notícies sobre preocupació d'IA (8, 12) no aporten informació nova respecte al que ja vaig actuar fa setmanes retallant QQQ i SMH; la resta de titulars (ASML, Vistagen, IBM, crypto) no afecten cap posició de la cartera. Mantinc l'estratègia estable per protegir el capital de cara al tram final.",
         "context": null,
         "riscos": null,
         "expectativa": null,
@@ -5901,6 +6015,22 @@
       {
         "setmana": 28,
         "data": "2026-11-30",
+        "decisio": "mantenir",
+        "confianca": 0,
+        "nivell_risc": "—",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "(sense resposta: límit de peticions (429) (després de 6 intents))",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
+        "resultat": 0.15
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
         "decisio": "mantenir",
         "confianca": 0,
         "nivell_risc": "—",
@@ -7108,6 +7238,22 @@
         "context": null,
         "riscos": null,
         "expectativa": null,
+        "resultat": -0.36
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "confianca": 6,
+        "nivell_risc": "moderat",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "A tres setmanes del final, operar de manera massiva només afegiria costos de comissió (0,1%) sense una certesa clara de guanys extraordinaris. Prefereixo mantenir la cartera actual i deixar que els actius defensius i de qualitat capturin qualsevol rebote de final d'any.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
         "resultat": null
       }
     ],
@@ -7876,6 +8022,39 @@
           }
         ],
         "justificacio": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
+        "resultat": 0.2
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "reajustar",
+        "confianca": 7,
+        "nivell_risc": "moderat",
+        "comprats": [
+          "GLD",
+          "XLE"
+        ],
+        "venuts": [
+          "MSFT",
+          "XLV"
+        ],
+        "mantinguts": [],
+        "operacions": [
+          {
+            "vendre": "XLV",
+            "comprar": "GLD",
+            "import": 600.0
+          },
+          {
+            "vendre": "MSFT",
+            "comprar": "XLE",
+            "import": 300.0
+          }
+        ],
+        "justificacio": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
         "context": null,
         "riscos": null,
         "expectativa": null,
@@ -8650,6 +8829,22 @@
         "context": null,
         "riscos": null,
         "expectativa": null,
+        "resultat": 0.63
+      },
+      {
+        "setmana": 29,
+        "data": "2026-12-07",
+        "decisio": "mantenir",
+        "confianca": 0,
+        "nivell_risc": "—",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "(sense resposta: error HTTP 402 (402))",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
         "resultat": null
       }
     ]
@@ -8662,8 +8857,8 @@
         "tipus": "etf",
         "sector": "Salut",
         "pais": "Global",
-        "pes": 22.0,
-        "valor": 2119
+        "pes": 22.2,
+        "valor": 2137
       },
       {
         "ticker": "SPY",
@@ -8672,7 +8867,7 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 16.6,
-        "valor": 1594
+        "valor": 1596
       },
       {
         "ticker": "TLT",
@@ -8680,8 +8875,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 13.6,
-        "valor": 1306
+        "pes": 13.4,
+        "valor": 1296
       },
       {
         "ticker": "XLE",
@@ -8689,8 +8884,8 @@
         "tipus": "etf",
         "sector": "Energia",
         "pais": "Global",
-        "pes": 13.1,
-        "valor": 1264
+        "pes": 13.4,
+        "valor": 1292
       },
       {
         "ticker": "SMH",
@@ -8699,7 +8894,7 @@
         "sector": "IA i semiconductors",
         "pais": "Global",
         "pes": 11.2,
-        "valor": 1078
+        "valor": 1082
       },
       {
         "ticker": "QQQ",
@@ -8708,7 +8903,7 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 10.3,
-        "valor": 990
+        "valor": 997
       },
       {
         "ticker": "RSP",
@@ -8717,7 +8912,7 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 7.4,
-        "valor": 711
+        "valor": 717
       },
       {
         "ticker": "NVDA",
@@ -8725,8 +8920,17 @@
         "tipus": "accio",
         "sector": "Semiconductors",
         "pais": "EUA",
-        "pes": 5.8,
-        "valor": 558
+        "pes": 5.3,
+        "valor": 516
+      },
+      {
+        "ticker": "EFECTIU",
+        "nom": "Efectiu",
+        "tipus": "efectiu",
+        "sector": "Efectiu",
+        "pais": "—",
+        "pes": 0.0,
+        "valor": 1
       },
       {
         "ticker": "IBB",
@@ -8746,7 +8950,7 @@
         "sector": "Salut",
         "pais": "Global",
         "pes": 22.8,
-        "valor": 2169
+        "valor": 2187
       },
       {
         "ticker": "SPY",
@@ -8754,8 +8958,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 21.3,
-        "valor": 2027
+        "pes": 21.2,
+        "valor": 2030
       },
       {
         "ticker": "VGK",
@@ -8764,7 +8968,7 @@
         "sector": "Mercats internacionals",
         "pais": "Global",
         "pes": 13.7,
-        "valor": 1306
+        "valor": 1313
       },
       {
         "ticker": "QQQ",
@@ -8773,7 +8977,7 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 12.9,
-        "valor": 1227
+        "valor": 1236
       },
       {
         "ticker": "XLE",
@@ -8781,8 +8985,8 @@
         "tipus": "etf",
         "sector": "Energia",
         "pais": "Global",
-        "pes": 8.3,
-        "valor": 792
+        "pes": 8.4,
+        "valor": 809
       },
       {
         "ticker": "GLD",
@@ -8790,8 +8994,8 @@
         "tipus": "etf",
         "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 8.0,
-        "valor": 761
+        "pes": 8.2,
+        "valor": 791
       },
       {
         "ticker": "SHY",
@@ -8799,8 +9003,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 7.5,
-        "valor": 710
+        "pes": 7.4,
+        "valor": 708
       },
       {
         "ticker": "IEF",
@@ -8808,8 +9012,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 5.3,
-        "valor": 502
+        "pes": 5.2,
+        "valor": 498
       },
       {
         "ticker": "EFECTIU",
@@ -8828,8 +9032,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 35.4,
-        "valor": 3168
+        "pes": 35.8,
+        "valor": 3195
       },
       {
         "ticker": "SCHD",
@@ -8837,8 +9041,8 @@
         "tipus": "etf",
         "sector": "Dividends",
         "pais": "Global",
-        "pes": 35.3,
-        "valor": 3158
+        "pes": 35.5,
+        "valor": 3168
       },
       {
         "ticker": "PDD",
@@ -8846,8 +9050,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "Xina",
-        "pes": 9.9,
-        "valor": 890
+        "pes": 9.5,
+        "valor": 847
       },
       {
         "ticker": "XLP",
@@ -8856,16 +9060,7 @@
         "sector": "Defensius",
         "pais": "Global",
         "pes": 7.0,
-        "valor": 622
-      },
-      {
-        "ticker": "QCOM",
-        "nom": "Qualcomm",
-        "tipus": "accio",
-        "sector": "Semiconductors",
-        "pais": "EUA",
-        "pes": 5.6,
-        "valor": 500
+        "valor": 623
       },
       {
         "ticker": "PLTR",
@@ -8873,8 +9068,17 @@
         "tipus": "accio",
         "sector": "Tecnologia",
         "pais": "EUA",
-        "pes": 5.6,
-        "valor": 500
+        "pes": 5.8,
+        "valor": 517
+      },
+      {
+        "ticker": "QCOM",
+        "nom": "Qualcomm",
+        "tipus": "accio",
+        "sector": "Semiconductors",
+        "pais": "EUA",
+        "pes": 5.1,
+        "valor": 452
       },
       {
         "ticker": "SMH",
@@ -8884,18 +9088,18 @@
         "pais": "Global",
         "pes": 1.3,
         "valor": 113
+      },
+      {
+        "ticker": "EFECTIU",
+        "nom": "Efectiu",
+        "tipus": "efectiu",
+        "sector": "Efectiu",
+        "pais": "—",
+        "pes": 0.0,
+        "valor": 3
       }
     ],
     "deepseek": [
-      {
-        "ticker": "XLV",
-        "nom": "Salut EUA",
-        "tipus": "etf",
-        "sector": "Salut",
-        "pais": "Global",
-        "pes": 25.9,
-        "valor": 2444
-      },
       {
         "ticker": "SPY",
         "nom": "S&P 500 (SPDR)",
@@ -8903,16 +9107,16 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 19.8,
-        "valor": 1870
+        "valor": 1873
       },
       {
-        "ticker": "VIG",
-        "nom": "Dividends creixents (Vanguard)",
+        "ticker": "XLV",
+        "nom": "Salut EUA",
         "tipus": "etf",
-        "sector": "Dividends",
+        "sector": "Salut",
         "pais": "Global",
-        "pes": 15.2,
-        "valor": 1433
+        "pes": 19.7,
+        "valor": 1865
       },
       {
         "ticker": "GLD",
@@ -8920,8 +9124,17 @@
         "tipus": "etf",
         "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 12.4,
-        "valor": 1167
+        "pes": 19.1,
+        "valor": 1813
+      },
+      {
+        "ticker": "VIG",
+        "nom": "Dividends creixents (Vanguard)",
+        "tipus": "etf",
+        "sector": "Dividends",
+        "pais": "Global",
+        "pes": 15.1,
+        "valor": 1434
       },
       {
         "ticker": "QQQ",
@@ -8929,17 +9142,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 10.2,
-        "valor": 965
-      },
-      {
-        "ticker": "MSFT",
-        "nom": "Microsoft",
-        "tipus": "accio",
-        "sector": "Tecnologia",
-        "pais": "EUA",
-        "pes": 7.4,
-        "valor": 697
+        "pes": 10.3,
+        "valor": 972
       },
       {
         "ticker": "BIL",
@@ -8948,7 +9152,25 @@
         "sector": "Renda fixa",
         "pais": "Global",
         "pes": 4.5,
-        "valor": 425
+        "valor": 424
+      },
+      {
+        "ticker": "XLE",
+        "nom": "Energia EUA",
+        "tipus": "etf",
+        "sector": "Energia",
+        "pais": "Global",
+        "pes": 4.4,
+        "valor": 420
+      },
+      {
+        "ticker": "MSFT",
+        "nom": "Microsoft",
+        "tipus": "accio",
+        "sector": "Tecnologia",
+        "pais": "EUA",
+        "pes": 3.6,
+        "valor": 338
       },
       {
         "ticker": "CVX",
@@ -8960,22 +9182,13 @@
         "valor": 326
       },
       {
-        "ticker": "XLE",
-        "nom": "Energia EUA",
-        "tipus": "etf",
-        "sector": "Energia",
-        "pais": "Global",
-        "pes": 1.2,
-        "valor": 117
-      },
-      {
         "ticker": "EFECTIU",
         "nom": "Efectiu",
         "tipus": "efectiu",
         "sector": "Efectiu",
         "pais": "—",
         "pes": 0.0,
-        "valor": 4
+        "valor": 3
       }
     ],
     "mistral": [
@@ -8985,8 +9198,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 18.8,
-        "valor": 1885
+        "pes": 18.7,
+        "valor": 1888
       },
       {
         "ticker": "USMV",
@@ -8995,7 +9208,7 @@
         "sector": "Defensius",
         "pais": "Global",
         "pes": 13.2,
-        "valor": 1321
+        "valor": 1335
       },
       {
         "ticker": "VHT",
@@ -9004,7 +9217,7 @@
         "sector": "Salut",
         "pais": "Global",
         "pes": 10.5,
-        "valor": 1054
+        "valor": 1065
       },
       {
         "ticker": "SMH",
@@ -9013,7 +9226,7 @@
         "sector": "IA i semiconductors",
         "pais": "Global",
         "pes": 7.9,
-        "valor": 791
+        "valor": 794
       },
       {
         "ticker": "GLD",
@@ -9021,17 +9234,8 @@
         "tipus": "etf",
         "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 6.5,
-        "valor": 649
-      },
-      {
-        "ticker": "IEF",
-        "nom": "Bons EUA 7-10 anys",
-        "tipus": "etf",
-        "sector": "Renda fixa",
-        "pais": "Global",
-        "pes": 6.2,
-        "valor": 623
+        "pes": 6.7,
+        "valor": 675
       },
       {
         "ticker": "NESN.SW",
@@ -9041,6 +9245,15 @@
         "pais": "Suïssa",
         "pes": 6.2,
         "valor": 625
+      },
+      {
+        "ticker": "IEF",
+        "nom": "Bons EUA 7-10 anys",
+        "tipus": "etf",
+        "sector": "Renda fixa",
+        "pais": "Global",
+        "pes": 6.1,
+        "valor": 619
       },
       {
         "ticker": "VIG",
@@ -9058,7 +9271,7 @@
         "sector": "Energia",
         "pais": "Global",
         "pes": 5.5,
-        "valor": 548
+        "valor": 560
       },
       {
         "ticker": "VGK",
@@ -9067,7 +9280,7 @@
         "sector": "Mercats internacionals",
         "pais": "Global",
         "pes": 4.3,
-        "valor": 436
+        "valor": 439
       },
       {
         "ticker": "PG",
@@ -9075,8 +9288,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "EUA",
-        "pes": 4.1,
-        "valor": 414
+        "pes": 4.2,
+        "valor": 422
       },
       {
         "ticker": "EWJ",
@@ -9084,8 +9297,8 @@
         "tipus": "etf",
         "sector": "Mercats internacionals",
         "pais": "Global",
-        "pes": 3.7,
-        "valor": 375
+        "pes": 3.8,
+        "valor": 383
       },
       {
         "ticker": "XLV",
@@ -9094,7 +9307,7 @@
         "sector": "Salut",
         "pais": "Global",
         "pes": 3.5,
-        "valor": 356
+        "valor": 359
       },
       {
         "ticker": "ADBE",
@@ -9102,8 +9315,8 @@
         "tipus": "accio",
         "sector": "Tecnologia",
         "pais": "EUA",
-        "pes": 2.0,
-        "valor": 198
+        "pes": 1.8,
+        "valor": 184
       },
       {
         "ticker": "NVDA",
@@ -9111,8 +9324,8 @@
         "tipus": "accio",
         "sector": "Semiconductors",
         "pais": "EUA",
-        "pes": 1.0,
-        "valor": 96
+        "pes": 0.9,
+        "valor": 89
       },
       {
         "ticker": "BABA",
@@ -9120,8 +9333,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "Xina",
-        "pes": 0.8,
-        "valor": 77
+        "pes": 0.7,
+        "valor": 74
       },
       {
         "ticker": "EFECTIU",
@@ -9130,11 +9343,59 @@
         "sector": "Efectiu",
         "pais": "—",
         "pes": 0.2,
-        "valor": 19
+        "valor": 20
       }
     ]
   },
   "canvis": [
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "model": "deepseek",
+      "ticker": "XLV",
+      "accio": "reduït",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 600.0,
+      "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "model": "deepseek",
+      "ticker": "GLD",
+      "accio": "augmentat",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 600.0,
+      "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "model": "deepseek",
+      "ticker": "MSFT",
+      "accio": "reduït",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 300.0,
+      "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "model": "deepseek",
+      "ticker": "XLE",
+      "accio": "augmentat",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 300.0,
+      "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
+      "impacte": 0.0
+    },
     {
       "setmana": 28,
       "data": "2026-11-30",
@@ -9145,7 +9406,7 @@
       "pesDespres": null,
       "import": 622.38,
       "motiu": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig, aprofitant el recent rebot de la cartera i el nou impuls del sector tecnològic i de la intel·ligència artificial. Procedim a vendre la meitat de la nostra posició en XLP, un ETF de consum bàsic massa defensiu per als nostres objectius actuals, per alliberar capital per a oportunitats de major creixement. També liquidem la nostra posició en Microsoft (MSFT) donada la notícia de la competència directa d'Amazon en el seu sector de software basat en IA, preferint reassignar aquests fons a empreses amb un potencial de creixement més clar en l'actual context. Amb els fons alliberats, invertim en Palantir (PLTR), una empresa de software d'IA amb un fort momentum aquesta setmana i que s'alinea perfectament amb el 'revived AI trade sentiment'. També afegim Qualcomm (QCOM), un líder en semiconductors amb un bon rendiment setmanal i que es beneficiarà de la demanda creixent de xips per a dispositius intel·ligents i IA. Finalment, comprem una petita posició en l'ETF de semiconductors (SMH) per tenir una exposició diversificada al sector de xips, que ha patit caigudes significatives recentment però podria experimentar un fort rebot amb el nou sentiment positiu al voltant de la IA. Aquesta estratègia busca un equilibri entre una base sòlida (RSP, SCHD, PDD) i apostes de creixement agressives en sectors clau.",
-      "impacte": 0.0
+      "impacte": -0.36
     },
     {
       "setmana": 28,
@@ -9157,7 +9418,7 @@
       "pesDespres": null,
       "import": 487.62,
       "motiu": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig, aprofitant el recent rebot de la cartera i el nou impuls del sector tecnològic i de la intel·ligència artificial. Procedim a vendre la meitat de la nostra posició en XLP, un ETF de consum bàsic massa defensiu per als nostres objectius actuals, per alliberar capital per a oportunitats de major creixement. També liquidem la nostra posició en Microsoft (MSFT) donada la notícia de la competència directa d'Amazon en el seu sector de software basat en IA, preferint reassignar aquests fons a empreses amb un potencial de creixement més clar en l'actual context. Amb els fons alliberats, invertim en Palantir (PLTR), una empresa de software d'IA amb un fort momentum aquesta setmana i que s'alinea perfectament amb el 'revived AI trade sentiment'. També afegim Qualcomm (QCOM), un líder en semiconductors amb un bon rendiment setmanal i que es beneficiarà de la demanda creixent de xips per a dispositius intel·ligents i IA. Finalment, comprem una petita posició en l'ETF de semiconductors (SMH) per tenir una exposició diversificada al sector de xips, que ha patit caigudes significatives recentment però podria experimentar un fort rebot amb el nou sentiment positiu al voltant de la IA. Aquesta estratègia busca un equilibri entre una base sòlida (RSP, SCHD, PDD) i apostes de creixement agressives en sectors clau.",
-      "impacte": 0.0
+      "impacte": -0.36
     },
     {
       "setmana": 28,
@@ -9169,7 +9430,7 @@
       "pesDespres": null,
       "import": 500.0,
       "motiu": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig, aprofitant el recent rebot de la cartera i el nou impuls del sector tecnològic i de la intel·ligència artificial. Procedim a vendre la meitat de la nostra posició en XLP, un ETF de consum bàsic massa defensiu per als nostres objectius actuals, per alliberar capital per a oportunitats de major creixement. També liquidem la nostra posició en Microsoft (MSFT) donada la notícia de la competència directa d'Amazon en el seu sector de software basat en IA, preferint reassignar aquests fons a empreses amb un potencial de creixement més clar en l'actual context. Amb els fons alliberats, invertim en Palantir (PLTR), una empresa de software d'IA amb un fort momentum aquesta setmana i que s'alinea perfectament amb el 'revived AI trade sentiment'. També afegim Qualcomm (QCOM), un líder en semiconductors amb un bon rendiment setmanal i que es beneficiarà de la demanda creixent de xips per a dispositius intel·ligents i IA. Finalment, comprem una petita posició en l'ETF de semiconductors (SMH) per tenir una exposició diversificada al sector de xips, que ha patit caigudes significatives recentment però podria experimentar un fort rebot amb el nou sentiment positiu al voltant de la IA. Aquesta estratègia busca un equilibri entre una base sòlida (RSP, SCHD, PDD) i apostes de creixement agressives en sectors clau.",
-      "impacte": 0.0
+      "impacte": -0.36
     },
     {
       "setmana": 28,
@@ -9181,7 +9442,7 @@
       "pesDespres": null,
       "import": 500.0,
       "motiu": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig, aprofitant el recent rebot de la cartera i el nou impuls del sector tecnològic i de la intel·ligència artificial. Procedim a vendre la meitat de la nostra posició en XLP, un ETF de consum bàsic massa defensiu per als nostres objectius actuals, per alliberar capital per a oportunitats de major creixement. També liquidem la nostra posició en Microsoft (MSFT) donada la notícia de la competència directa d'Amazon en el seu sector de software basat en IA, preferint reassignar aquests fons a empreses amb un potencial de creixement més clar en l'actual context. Amb els fons alliberats, invertim en Palantir (PLTR), una empresa de software d'IA amb un fort momentum aquesta setmana i que s'alinea perfectament amb el 'revived AI trade sentiment'. També afegim Qualcomm (QCOM), un líder en semiconductors amb un bon rendiment setmanal i que es beneficiarà de la demanda creixent de xips per a dispositius intel·ligents i IA. Finalment, comprem una petita posició en l'ETF de semiconductors (SMH) per tenir una exposició diversificada al sector de xips, que ha patit caigudes significatives recentment però podria experimentar un fort rebot amb el nou sentiment positiu al voltant de la IA. Aquesta estratègia busca un equilibri entre una base sòlida (RSP, SCHD, PDD) i apostes de creixement agressives en sectors clau.",
-      "impacte": 0.0
+      "impacte": -0.36
     },
     {
       "setmana": 28,
@@ -9193,7 +9454,7 @@
       "pesDespres": null,
       "import": 112.74,
       "motiu": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig, aprofitant el recent rebot de la cartera i el nou impuls del sector tecnològic i de la intel·ligència artificial. Procedim a vendre la meitat de la nostra posició en XLP, un ETF de consum bàsic massa defensiu per als nostres objectius actuals, per alliberar capital per a oportunitats de major creixement. També liquidem la nostra posició en Microsoft (MSFT) donada la notícia de la competència directa d'Amazon en el seu sector de software basat en IA, preferint reassignar aquests fons a empreses amb un potencial de creixement més clar en l'actual context. Amb els fons alliberats, invertim en Palantir (PLTR), una empresa de software d'IA amb un fort momentum aquesta setmana i que s'alinea perfectament amb el 'revived AI trade sentiment'. També afegim Qualcomm (QCOM), un líder en semiconductors amb un bon rendiment setmanal i que es beneficiarà de la demanda creixent de xips per a dispositius intel·ligents i IA. Finalment, comprem una petita posició en l'ETF de semiconductors (SMH) per tenir una exposició diversificada al sector de xips, que ha patit caigudes significatives recentment però podria experimentar un fort rebot amb el nou sentiment positiu al voltant de la IA. Aquesta estratègia busca un equilibri entre una base sòlida (RSP, SCHD, PDD) i apostes de creixement agressives en sectors clau.",
-      "impacte": 0.0
+      "impacte": -0.36
     },
     {
       "setmana": 28,
@@ -9205,7 +9466,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 28,
@@ -9217,7 +9478,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 28,
@@ -9229,7 +9490,7 @@
       "pesDespres": null,
       "import": 700.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 28,
@@ -9241,7 +9502,7 @@
       "pesDespres": null,
       "import": 700.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 28,
@@ -9253,7 +9514,7 @@
       "pesDespres": null,
       "import": 300.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 28,
@@ -9265,7 +9526,7 @@
       "pesDespres": null,
       "import": 300.0,
       "motiu": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redueixo BIL en 1.600 € (del 21,4% al 4,5%) i reforço tres actius amb potencial de recuperació: QQQ (+600 €) perquè el Nasdaq ha corregit un 9% el mes i els titulars [3,4,12] mostren un rebot del sentiment en IA i tecnològiques; XLV (+700 €) perquè la salut és el sector més fort (+3.8% setmanal, +4.0% mensual) i el titular [7] confirma catalitzadors en biotecnologia; i MSFT (+300 €) perquè tot i la competència d'Amazon [10], la caiguda de l'1.1% setmanal després d'un mes de -5.7% sembla exagerada per a un líder de qualitat. No toco GLD (l'or ja ha caigut molt i podria rebotar), ni SPY, ni VIG. Mantinc XLE i CVX residuals perquè el petroli pot seguir feble [2]. Amb aquest moviment, la cartera passa a tenir un 6.6% en QQQ, un 25.9% en XLV i un 7.9% en MSFT, dins dels límits, i redueixo l'efectiu improductiu. És un pas valent però raonable: no vull acabar el torneig amb massa por acumulada.",
-      "impacte": 0.0
+      "impacte": 0.2
     },
     {
       "setmana": 27,
@@ -9277,7 +9538,7 @@
       "pesDespres": null,
       "import": 500.0,
       "motiu": "Retallo QQQ d'un 18% a ~12.6% perquè el Nasdaq continua sent el focus del selloff d'IA/semiconductors i amb un VIX per sobre de 31 no vull sobreexposar-me a la part més volàtil de la cartera a 5 setmanes del tancament. També redueixo XLV d'un 27.2% a ~22.8% perquè la notícia sobre retallades a Medicare Advantage (titular 12) és un risc sectorial concret i persistent, no només soroll d'una setmana, i una posició del 27% en un sol ETF sectorial és massa concentrada per l'horitzó que em queda. El capital va cap a IEF i SHY, que aquesta mateixa setmana han demostrat fer de coixí (+2.5% i +1.3% respectivament) mentre tota la renda variable cau, reforçant la part defensiva de la cartera de cara al tram final del torneig sense sortir-me'n del tot de la renda variable (SPY i VGK es mantenen intactes com a nucli diversificat).",
-      "impacte": 4.37
+      "impacte": 5.26
     },
     {
       "setmana": 27,
@@ -9289,7 +9550,7 @@
       "pesDespres": null,
       "import": 500.0,
       "motiu": "Retallo QQQ d'un 18% a ~12.6% perquè el Nasdaq continua sent el focus del selloff d'IA/semiconductors i amb un VIX per sobre de 31 no vull sobreexposar-me a la part més volàtil de la cartera a 5 setmanes del tancament. També redueixo XLV d'un 27.2% a ~22.8% perquè la notícia sobre retallades a Medicare Advantage (titular 12) és un risc sectorial concret i persistent, no només soroll d'una setmana, i una posició del 27% en un sol ETF sectorial és massa concentrada per l'horitzó que em queda. El capital va cap a IEF i SHY, que aquesta mateixa setmana han demostrat fer de coixí (+2.5% i +1.3% respectivament) mentre tota la renda variable cau, reforçant la part defensiva de la cartera de cara al tram final del torneig sense sortir-me'n del tot de la renda variable (SPY i VGK es mantenen intactes com a nucli diversificat).",
-      "impacte": 4.37
+      "impacte": 5.26
     },
     {
       "setmana": 27,
@@ -9301,7 +9562,7 @@
       "pesDespres": null,
       "import": 400.0,
       "motiu": "Retallo QQQ d'un 18% a ~12.6% perquè el Nasdaq continua sent el focus del selloff d'IA/semiconductors i amb un VIX per sobre de 31 no vull sobreexposar-me a la part més volàtil de la cartera a 5 setmanes del tancament. També redueixo XLV d'un 27.2% a ~22.8% perquè la notícia sobre retallades a Medicare Advantage (titular 12) és un risc sectorial concret i persistent, no només soroll d'una setmana, i una posició del 27% en un sol ETF sectorial és massa concentrada per l'horitzó que em queda. El capital va cap a IEF i SHY, que aquesta mateixa setmana han demostrat fer de coixí (+2.5% i +1.3% respectivament) mentre tota la renda variable cau, reforçant la part defensiva de la cartera de cara al tram final del torneig sense sortir-me'n del tot de la renda variable (SPY i VGK es mantenen intactes com a nucli diversificat).",
-      "impacte": 4.37
+      "impacte": 5.26
     },
     {
       "setmana": 27,
@@ -9313,7 +9574,7 @@
       "pesDespres": null,
       "import": 400.0,
       "motiu": "Retallo QQQ d'un 18% a ~12.6% perquè el Nasdaq continua sent el focus del selloff d'IA/semiconductors i amb un VIX per sobre de 31 no vull sobreexposar-me a la part més volàtil de la cartera a 5 setmanes del tancament. També redueixo XLV d'un 27.2% a ~22.8% perquè la notícia sobre retallades a Medicare Advantage (titular 12) és un risc sectorial concret i persistent, no només soroll d'una setmana, i una posició del 27% en un sol ETF sectorial és massa concentrada per l'horitzó que em queda. El capital va cap a IEF i SHY, que aquesta mateixa setmana han demostrat fer de coixí (+2.5% i +1.3% respectivament) mentre tota la renda variable cau, reforçant la part defensiva de la cartera de cara al tram final del torneig sense sortir-me'n del tot de la renda variable (SPY i VGK es mantenen intactes com a nucli diversificat).",
-      "impacte": 4.37
+      "impacte": 5.26
     },
     {
       "setmana": 27,
@@ -9325,7 +9586,7 @@
       "pesDespres": null,
       "import": 444.31,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9337,7 +9598,7 @@
       "pesDespres": null,
       "import": 1331.02,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9349,7 +9610,7 @@
       "pesDespres": null,
       "import": 1142.54,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9361,7 +9622,7 @@
       "pesDespres": null,
       "import": 477.45,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9373,7 +9634,7 @@
       "pesDespres": null,
       "import": 750.0,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9385,7 +9646,7 @@
       "pesDespres": null,
       "import": 1000.0,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9397,7 +9658,7 @@
       "pesDespres": null,
       "import": 800.0,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9409,7 +9670,7 @@
       "pesDespres": null,
       "import": 840.0,
       "motiu": "La meva decisió de reajustament, tot i mantenir un nivell de risc agressiu, es basa en la necessitat urgent de protegir el capital i buscar la màxima rendibilitat en les 5 setmanes restants d'una manera més estratègica. La forta caiguda d'aquesta setmana, liderada per la tecnologia i els semiconductors, ha fet inviable la continuïtat d'una exposició tan concentrada. Venc SOXX, SPY, VTI i una part de MSFT per reduir la volatilitat directa a la tecnologia i als índexs de capitalització pesada, que són més vulnerables a les correccions actuals. Reasignaré els fons cap a RSP (S&P 500 equiponderat), que ofereix una diversificació més equilibrada de l'ampli mercat dels EUA i ha demostrat més resistència. Augmento la posició en SCHD, un ETF de dividends de qualitat que ha mostrat una resiliència relativa. Incorporo XLP, un ETF de consum bàsic, per afegir un element defensiu a la cartera, ja que aquest sector tendeix a ser estable en moments d'incertesa. Finalment, compro PDD (Temu), una empresa de comerç electrònic xinès que ha tingut un rendiment notablement fort aquesta setmana i aquest mes, oferint un component de creixement tàctic amb bones perspectives a curt termini. Aquesta reestructuració busca una recuperació més estable i diversificada en un entorn de mercat volàtil.",
-      "impacte": 5.05
+      "impacte": 4.66
     },
     {
       "setmana": 27,
@@ -9421,7 +9682,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 27,
@@ -9433,7 +9694,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 27,
@@ -9445,7 +9706,7 @@
       "pesDespres": null,
       "import": 361.62,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 27,
@@ -9457,7 +9718,7 @@
       "pesDespres": null,
       "import": 361.62,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 27,
@@ -9469,7 +9730,7 @@
       "pesDespres": null,
       "import": 200.0,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 27,
@@ -9481,7 +9742,7 @@
       "pesDespres": null,
       "import": 200.0,
       "motiu": "Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. Elimino completament NVDA (361,62 €) per la incertesa i la forta caiguda (titular 7), i redueixo QQQ en 200 € per la debilitat de la tecnologia. Amb aquests diners incremento BIL (lletres del Tresor a 1-3 mesos), que ha estat un dels pocs actius positius i aporta estabilitat en un entorn de por (VIX 31). Mantinc la resta de la cartera per no generar costos innecessaris i perquè SPY, VIG i GLD ja estan diversificats. Amb l'horitzó de 5 setmanes, prioritzo preservar capital.",
-      "impacte": 3.72
+      "impacte": 3.93
     },
     {
       "setmana": 26,
@@ -14029,9 +14290,9 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 28 · 2026-11-30",
-        "ultimBriefing": "Després de vuit setmanes de reajustos constants, aquesta setmana opto per la quietud: la cartera ha rebotat amb força (+4.37%) i les notícies sobre l'estabilitz…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 29 · 2026-12-07",
+        "ultimBriefing": "Amb només 3 setmanes per al tancament del torneig, la prioritat és preservar el que s'ha recuperat (dues setmanes consecutives en positiu) i evitar moviments im…"
       },
       {
         "id": "gpt",
@@ -14039,8 +14300,8 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 28 · 2026-11-30",
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 29 · 2026-12-07",
         "ultimBriefing": "(sense resposta: límit de peticions (429) (després de 6 intents))"
       },
       {
@@ -14049,9 +14310,9 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 28 · 2026-11-30",
-        "ultimBriefing": "La decisió de reajustar la cartera amb un enfocament agressiu respon a la necessitat urgent de maximitzar la rendibilitat en les últimes 4 setmanes del torneig,…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 29 · 2026-12-07",
+        "ultimBriefing": "A tres setmanes del final, operar de manera massiva només afegiria costos de comissió (0,1%) sense una certesa clara de guanys extraordinaris. Prefereixo manten…"
       },
       {
         "id": "deepseek",
@@ -14059,9 +14320,9 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 28 · 2026-11-30",
-        "ultimBriefing": "El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el mercat rebota. Redu…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 29 · 2026-12-07",
+        "ultimBriefing": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els ti…"
       },
       {
         "id": "mistral",
@@ -14069,8 +14330,8 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 28 · 2026-11-30",
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 29 · 2026-12-07",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
     ],
@@ -14091,48 +14352,48 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.52,
+      "volatilitat": 16.45,
       "max_caiguda": -10.95,
-      "sharpe": -0.53
+      "sharpe": -0.62
     },
     "gpt": {
-      "volatilitat": 21.57,
+      "volatilitat": 21.46,
       "max_caiguda": -14.33,
-      "sharpe": -0.28
+      "sharpe": -0.35
     },
     "gemini": {
-      "volatilitat": 20.73,
+      "volatilitat": 20.63,
       "max_caiguda": -17.16,
-      "sharpe": -1.36
+      "sharpe": -1.43
     },
     "deepseek": {
-      "volatilitat": 18.08,
+      "volatilitat": 18.0,
       "max_caiguda": -12.19,
-      "sharpe": -0.65
+      "sharpe": -0.74
     },
     "mistral": {
-      "volatilitat": 14.77,
+      "volatilitat": 14.72,
       "max_caiguda": -7.52,
-      "sharpe": 0.42
+      "sharpe": 0.31
     },
     "index": {
-      "volatilitat": 19.52,
+      "volatilitat": 19.44,
       "max_caiguda": -9.68,
-      "sharpe": 0.46
+      "sharpe": 0.38
     }
   },
   "comissions": {
     "gpt": 34.09,
     "claude": 20.21,
     "gemini": 59.99,
-    "deepseek": 47.44,
+    "deepseek": 49.24,
     "mistral": 15.72
   },
   "dividends": {
-    "mistral": 19.42,
+    "mistral": 19.58,
     "claude": 13.16,
-    "gemini": 11.55,
-    "gpt": 5.04,
+    "gemini": 14.12,
+    "gpt": 5.97,
     "deepseek": 11.22,
     "index": 25.0
   },
@@ -14149,7 +14410,7 @@
         },
         {
           "model": "claude",
-          "pes": 21.3
+          "pes": 21.2
         },
         {
           "model": "deepseek",
@@ -14157,7 +14418,7 @@
         },
         {
           "model": "mistral",
-          "pes": 18.8
+          "pes": 18.7
         }
       ]
     },
@@ -14169,7 +14430,7 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 22.0
+          "pes": 22.2
         },
         {
           "model": "claude",
@@ -14177,7 +14438,7 @@
         },
         {
           "model": "deepseek",
-          "pes": 25.9
+          "pes": 19.7
         },
         {
           "model": "mistral",
@@ -14193,19 +14454,39 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 13.1
+          "pes": 13.4
         },
         {
           "model": "claude",
-          "pes": 8.3
+          "pes": 8.4
         },
         {
           "model": "deepseek",
-          "pes": 1.2
+          "pes": 4.4
         },
         {
           "model": "mistral",
           "pes": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "GLD",
+      "nom": "Or físic (SPDR)",
+      "tipus": "etf",
+      "sector": "Metalls preciosos",
+      "models": [
+        {
+          "model": "claude",
+          "pes": 8.2
+        },
+        {
+          "model": "deepseek",
+          "pes": 19.1
+        },
+        {
+          "model": "mistral",
+          "pes": 6.7
         }
       ]
     },
@@ -14225,27 +14506,7 @@
         },
         {
           "model": "deepseek",
-          "pes": 10.2
-        }
-      ]
-    },
-    {
-      "ticker": "GLD",
-      "nom": "Or físic (SPDR)",
-      "tipus": "etf",
-      "sector": "Metalls preciosos",
-      "models": [
-        {
-          "model": "claude",
-          "pes": 8.0
-        },
-        {
-          "model": "deepseek",
-          "pes": 12.4
-        },
-        {
-          "model": "mistral",
-          "pes": 6.5
+          "pes": 10.3
         }
       ]
     },
@@ -14281,7 +14542,7 @@
         },
         {
           "model": "gemini",
-          "pes": 35.4
+          "pes": 35.8
         }
       ]
     },
@@ -14293,7 +14554,7 @@
       "models": [
         {
           "model": "deepseek",
-          "pes": 15.2
+          "pes": 15.1
         },
         {
           "model": "mistral",
@@ -14325,11 +14586,11 @@
       "models": [
         {
           "model": "claude",
-          "pes": 5.3
+          "pes": 5.2
         },
         {
           "model": "mistral",
-          "pes": 6.2
+          "pes": 6.1
         }
       ]
     },
@@ -14341,11 +14602,11 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 5.8
+          "pes": 5.3
         },
         {
           "model": "mistral",
-          "pes": 1.0
+          "pes": 0.9
         }
       ]
     },
@@ -14357,7 +14618,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 35.3
+          "pes": 35.5
         }
       ]
     },
@@ -14369,7 +14630,7 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 13.6
+          "pes": 13.4
         }
       ]
     },
@@ -14405,7 +14666,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 9.9
+          "pes": 9.5
         }
       ]
     },
@@ -14417,18 +14678,6 @@
       "models": [
         {
           "model": "claude",
-          "pes": 7.5
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "nom": "Microsoft",
-      "tipus": "accio",
-      "sector": "Tecnologia",
-      "models": [
-        {
-          "model": "deepseek",
           "pes": 7.4
         }
       ]
@@ -14458,18 +14707,6 @@
       ]
     },
     {
-      "ticker": "QCOM",
-      "nom": "Qualcomm",
-      "tipus": "accio",
-      "sector": "Semiconductors",
-      "models": [
-        {
-          "model": "gemini",
-          "pes": 5.6
-        }
-      ]
-    },
-    {
       "ticker": "PLTR",
       "nom": "Palantir",
       "tipus": "accio",
@@ -14477,7 +14714,19 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 5.6
+          "pes": 5.8
+        }
+      ]
+    },
+    {
+      "ticker": "QCOM",
+      "nom": "Qualcomm",
+      "tipus": "accio",
+      "sector": "Semiconductors",
+      "models": [
+        {
+          "model": "gemini",
+          "pes": 5.1
         }
       ]
     },
@@ -14501,7 +14750,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 4.1
+          "pes": 4.2
         }
       ]
     },
@@ -14513,7 +14762,19 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 3.7
+          "pes": 3.8
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "nom": "Microsoft",
+      "tipus": "accio",
+      "sector": "Tecnologia",
+      "models": [
+        {
+          "model": "deepseek",
+          "pes": 3.6
         }
       ]
     },
@@ -14537,7 +14798,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 2.0
+          "pes": 1.8
         }
       ]
     },
@@ -14549,7 +14810,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 0.8
+          "pes": 0.7
         }
       ]
     },
@@ -14570,29 +14831,32 @@
     "gpt": {
       "sectors": {
         "Índexs principals": 34.3,
-        "Salut": 22.0,
-        "Renda fixa": 13.6,
-        "Energia": 13.1,
+        "Salut": 22.2,
+        "Renda fixa": 13.4,
+        "Energia": 13.4,
         "IA i semiconductors": 11.2,
-        "Semiconductors": 5.8
+        "Semiconductors": 5.3,
+        "Efectiu": 0.0
       },
       "paisos": {
-        "Global": 94.2,
-        "EUA": 5.8
+        "Global": 94.5,
+        "EUA": 5.3,
+        "—": 0.0
       },
       "tipus": {
-        "Fons (ETFs)": 94.2,
-        "Accions": 5.8
+        "Fons (ETFs)": 94.5,
+        "Accions": 5.3,
+        "Efectiu": 0.0
       }
     },
     "claude": {
       "sectors": {
-        "Índexs principals": 34.2,
+        "Índexs principals": 34.1,
         "Salut": 22.8,
         "Mercats internacionals": 13.7,
-        "Renda fixa": 12.8,
-        "Energia": 8.3,
-        "Metalls preciosos": 8.0,
+        "Renda fixa": 12.6,
+        "Energia": 8.4,
+        "Metalls preciosos": 8.2,
         "Efectiu": 0.1
       },
       "paisos": {
@@ -14606,77 +14870,140 @@
     },
     "gemini": {
       "sectors": {
-        "Índexs principals": 35.4,
-        "Dividends": 35.3,
-        "Consum": 9.9,
+        "Índexs principals": 35.8,
+        "Dividends": 35.5,
+        "Consum": 9.5,
         "Defensius": 7.0,
-        "Semiconductors": 5.6,
-        "Tecnologia": 5.6,
-        "IA i semiconductors": 1.3
+        "Tecnologia": 5.8,
+        "Semiconductors": 5.1,
+        "IA i semiconductors": 1.3,
+        "Efectiu": 0.0
       },
       "paisos": {
-        "Global": 79.0,
-        "EUA": 11.2,
-        "Xina": 9.9
+        "Global": 79.6,
+        "EUA": 10.9,
+        "Xina": 9.5,
+        "—": 0.0
       },
       "tipus": {
-        "Fons (ETFs)": 79.0,
-        "Accions": 21.1
+        "Fons (ETFs)": 79.6,
+        "Accions": 20.4,
+        "Efectiu": 0.0
       }
     },
     "deepseek": {
       "sectors": {
-        "Índexs principals": 30.0,
-        "Salut": 25.9,
-        "Dividends": 15.2,
-        "Metalls preciosos": 12.4,
-        "Tecnologia": 7.4,
-        "Energia": 4.7,
+        "Índexs principals": 30.1,
+        "Salut": 19.7,
+        "Metalls preciosos": 19.1,
+        "Dividends": 15.1,
+        "Energia": 7.9,
         "Renda fixa": 4.5,
+        "Tecnologia": 3.6,
         "Efectiu": 0.0
       },
       "paisos": {
-        "Global": 89.2,
-        "EUA": 10.9,
+        "Global": 92.9,
+        "EUA": 7.1,
         "—": 0.0
       },
       "tipus": {
-        "Fons (ETFs)": 89.2,
-        "Accions": 10.9,
+        "Fons (ETFs)": 92.9,
+        "Accions": 7.1,
         "Efectiu": 0.0
       }
     },
     "mistral": {
       "sectors": {
-        "Índexs principals": 18.8,
+        "Índexs principals": 18.7,
         "Salut": 14.0,
         "Defensius": 13.2,
         "Consum": 11.1,
-        "Mercats internacionals": 8.0,
+        "Mercats internacionals": 8.1,
         "IA i semiconductors": 7.9,
-        "Metalls preciosos": 6.5,
-        "Renda fixa": 6.2,
+        "Metalls preciosos": 6.7,
+        "Renda fixa": 6.1,
         "Dividends": 5.7,
         "Energia": 5.5,
-        "Tecnologia": 2.0,
-        "Semiconductors": 1.0,
+        "Tecnologia": 1.8,
+        "Semiconductors": 0.9,
         "Efectiu": 0.2
       },
       "paisos": {
-        "Global": 85.8,
-        "EUA": 7.1,
+        "Global": 85.9,
+        "EUA": 6.9,
         "Suïssa": 6.2,
-        "Xina": 0.8,
+        "Xina": 0.7,
         "—": 0.2
       },
       "tipus": {
-        "Fons (ETFs)": 85.8,
-        "Accions": 14.1,
+        "Fons (ETFs)": 85.9,
+        "Accions": 13.8,
         "Efectiu": 0.2
       }
     }
   },
   "titulars": [
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "AI is changing the labor market — even if it’s not killing jobs"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Stock trading is moving toward 24/7. Here are the risks for retail investors"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Crypto companies accelerate plans to tackle AI security threat"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "UK homebuilding set back again as rates rise and firms struggle"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Vistagen announces exploration of strategic alternatives"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "El titán defensivo del Ibex que más gusta para capear el temporal el próximo año"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Ballooning AI debt could crowd out weak government borrowers, BIS warns"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Why is International Business Machines stock rising today?"
+    },
+    {
+      "setmana": 29,
+      "data": "2026-12-07",
+      "titular": "Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides"
+    },
     {
       "setmana": 28,
       "data": "2026-11-30",
