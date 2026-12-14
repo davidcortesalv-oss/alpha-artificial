@@ -1,55 +1,55 @@
 model,ticker,nom,tipus,sector,pais,unitats,valor,pes
-gpt,EFECTIU,Efectiu,efectiu,Efectiu,—,0.928531,0.93,0.01
-gpt,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.384599,1596.49,16.57
-gpt,TLT,Bons EUA 20+ anys,etf,Renda fixa,Global,17.506013,1296.01,13.45
-gpt,QQQ,Nasdaq 100,etf,Índexs principals,Global,1.656466,996.79,10.35
-gpt,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,2.670197,1082.3,11.23
-gpt,XLE,Energia EUA,etf,Energia,Global,22.334582,1292.02,13.41
-gpt,NVDA,Nvidia,accio,Semiconductors,EUA,4.039108,515.56,5.35
-gpt,XLV,Salut EUA,etf,Salut,Global,12.535554,2136.87,22.18
-gpt,IBB,Biotecnologia (Nasdaq),etf,Salut,Global,0.003807,0.8,0.01
-gpt,RSP,S&P 500 equiponderat,etf,Índexs principals,Global,3.547487,716.94,7.44
-claude,EFECTIU,Efectiu,efectiu,Efectiu,—,6.583638,6.58,0.07
-claude,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,3.032432,2030.21,21.19
-claude,VGK,Europa (Vanguard),etf,Mercats internacionals,Global,16.560984,1313.46,13.71
-claude,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,2.479099,790.83,8.25
-claude,QQQ,Nasdaq 100,etf,Índexs principals,Global,2.054603,1236.37,12.91
-claude,IEF,Bons EUA 7-10 anys,etf,Renda fixa,Global,5.962945,498.31,5.2
-claude,XLE,Energia EUA,etf,Energia,Global,13.985838,809.06,8.45
-claude,XLV,Salut EUA,etf,Salut,Global,12.830465,2187.14,22.83
-claude,SHY,Bons EUA 1-3 anys,etf,Renda fixa,Global,9.481309,708.29,7.39
-gemini,EFECTIU,Efectiu,efectiu,Efectiu,—,2.568582,2.57,0.03
-gemini,XLP,Consum bàsic EUA,etf,Defensius,Global,7.317742,623.24,6.99
-gemini,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,0.278898,113.04,1.27
-gemini,QCOM,Qualcomm,accio,Semiconductors,EUA,3.036231,452.21,5.07
-gemini,PLTR,Palantir,accio,Tecnologia,EUA,3.16144,517.23,5.8
-gemini,RSP,S&P 500 equiponderat,etf,Índexs principals,Global,15.809576,3195.06,35.83
-gemini,SCHD,Dividends de qualitat (Schwab),etf,Dividends,Global,96.484883,3168.25,35.52
-gemini,PDD,PDD (Temu),accio,Consum,Xina,10.97185,846.88,9.5
+gpt,EFECTIU,Efectiu,efectiu,Efectiu,—,0.928534,0.93,0.01
+gpt,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.384599,1559.17,16.57
+gpt,TLT,Bons EUA 20+ anys,etf,Renda fixa,Global,17.506013,1340.29,14.24
+gpt,QQQ,Nasdaq 100,etf,Índexs principals,Global,1.656466,983.66,10.45
+gpt,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,2.670197,1051.31,11.17
+gpt,XLE,Energia EUA,etf,Energia,Global,22.334582,1215.17,12.91
+gpt,NVDA,Nvidia,accio,Semiconductors,EUA,4.039108,473.56,5.03
+gpt,XLV,Salut EUA,etf,Salut,Global,12.535554,2086.11,22.17
+gpt,IBB,Biotecnologia (Nasdaq),etf,Salut,Global,0.003807,0.77,0.01
+gpt,RSP,S&P 500 equiponderat,etf,Índexs principals,Global,3.547487,698.36,7.42
+claude,EFECTIU,Efectiu,efectiu,Efectiu,—,6.203638,6.2,0.07
+claude,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,3.032432,1982.75,21.1
+claude,VGK,Europa (Vanguard),etf,Mercats internacionals,Global,16.560984,1290.29,13.73
+claude,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,2.479099,774.23,8.24
+claude,QQQ,Nasdaq 100,etf,Índexs principals,Global,2.054603,1220.09,12.98
+claude,IEF,Bons EUA 7-10 anys,etf,Renda fixa,Global,5.962945,510.4,5.43
+claude,XLE,Energia EUA,etf,Energia,Global,7.001507,380.93,4.05
+claude,XLV,Salut EUA,etf,Salut,Global,12.830465,2135.19,22.72
+claude,SHY,Bons EUA 1-3 anys,etf,Renda fixa,Global,14.489918,1098.24,11.69
+gemini,EFECTIU,Efectiu,efectiu,Efectiu,—,27.715903,27.72,0.32
+gemini,XLP,Consum bàsic EUA,etf,Defensius,Global,7.317742,606.61,6.96
+gemini,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,0.278898,109.81,1.26
+gemini,QCOM,Qualcomm,accio,Semiconductors,EUA,3.036231,426.37,4.89
+gemini,PLTR,Palantir,accio,Tecnologia,EUA,3.16144,521.66,5.99
+gemini,RSP,S&P 500 equiponderat,etf,Índexs principals,Global,15.809576,3112.28,35.71
+gemini,SCHD,Dividends de qualitat (Schwab),etf,Dividends,Global,96.484883,3026.42,34.73
+gemini,PDD,PDD (Temu),accio,Consum,Xina,10.97185,884.19,10.15
 deepseek,EFECTIU,Efectiu,efectiu,Efectiu,—,2.754418,2.75,0.03
-deepseek,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.7978,1873.12,19.79
-deepseek,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,5.682902,1812.83,19.15
-deepseek,QQQ,Nasdaq 100,etf,Índexs principals,Global,1.614609,971.6,10.26
-deepseek,VIG,Dividends creixents (Vanguard),etf,Dividends,Global,6.353284,1433.71,15.14
-deepseek,XLE,Energia EUA,etf,Energia,Global,7.252456,419.54,4.43
-deepseek,CVX,Chevron,accio,Energia,EUA,1.670619,326.15,3.45
-deepseek,BIL,Lletres del Tresor (1-3 mesos),etf,Renda fixa,Global,5.047544,424.41,4.48
-deepseek,XLV,Salut EUA,etf,Salut,Global,10.939497,1864.79,19.7
-deepseek,MSFT,Microsoft,accio,Tecnologia,EUA,0.816168,337.72,3.57
-mistral,EFECTIU,Efectiu,efectiu,Efectiu,—,19.573743,19.57,0.19
-mistral,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.819885,1887.91,18.69
-mistral,VGK,Europa (Vanguard),etf,Mercats internacionals,Global,5.529593,438.55,4.34
-mistral,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,2.115226,674.75,6.68
-mistral,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,1.959123,794.08,7.86
-mistral,EWJ,Japó,etf,Mercats internacionals,Global,4.592203,383.25,3.79
-mistral,IEF,Bons EUA 7-10 anys,etf,Renda fixa,Global,7.408162,619.08,6.13
-mistral,USMV,Mínima volatilitat EUA,etf,Defensius,Global,14.03876,1335.2,13.22
-mistral,XLE,Energia EUA,etf,Energia,Global,9.685986,560.32,5.55
-mistral,VHT,Sanitat (Vanguard),etf,Salut,Global,3.360904,1065.2,10.54
-mistral,XLV,Salut EUA,etf,Salut,Global,2.104797,358.79,3.55
-mistral,VIG,Dividends creixents (Vanguard),etf,Dividends,Global,2.5363,572.35,5.66
-mistral,NESN.SW,Nestlé,accio,Consum,Suïssa,6.557995,624.58,6.18
-mistral,PG,Procter & Gamble,accio,Consum,EUA,2.612089,422.45,4.18
-mistral,ADBE,Adobe,accio,Tecnologia,EUA,0.917315,184.39,1.83
-mistral,BABA,Alibaba,accio,Consum,Xina,0.939488,73.76,0.73
-mistral,NVDA,Nvidia,accio,Semiconductors,EUA,0.698147,89.11,0.88
+deepseek,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.7978,1829.34,19.78
+deepseek,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,5.682902,1774.78,19.19
+deepseek,QQQ,Nasdaq 100,etf,Índexs principals,Global,1.614609,958.81,10.37
+deepseek,VIG,Dividends creixents (Vanguard),etf,Dividends,Global,6.353284,1404.78,15.19
+deepseek,XLE,Energia EUA,etf,Energia,Global,7.252456,394.59,4.27
+deepseek,CVX,Chevron,accio,Energia,EUA,1.670619,305.84,3.31
+deepseek,BIL,Lletres del Tresor (1-3 mesos),etf,Renda fixa,Global,5.047544,429.98,4.65
+deepseek,XLV,Salut EUA,etf,Salut,Global,10.939497,1820.5,19.68
+deepseek,MSFT,Microsoft,accio,Tecnologia,EUA,0.816168,327.52,3.54
+mistral,EFECTIU,Efectiu,efectiu,Efectiu,—,19.573743,19.57,0.2
+mistral,SPY,S&P 500 (SPDR),etf,Índexs principals,Global,2.819885,1843.78,18.65
+mistral,VGK,Europa (Vanguard),etf,Mercats internacionals,Global,5.529593,430.82,4.36
+mistral,GLD,Or físic (SPDR),etf,Metalls preciosos,Global,2.115226,660.59,6.68
+mistral,SMH,Semiconductors (VanEck),etf,IA i semiconductors,Global,1.959123,771.35,7.8
+mistral,EWJ,Japó,etf,Mercats internacionals,Global,4.592203,371.31,3.76
+mistral,IEF,Bons EUA 7-10 anys,etf,Renda fixa,Global,7.408162,634.1,6.41
+mistral,USMV,Mínima volatilitat EUA,etf,Defensius,Global,14.03876,1308.48,13.23
+mistral,XLE,Energia EUA,etf,Energia,Global,9.685986,526.99,5.33
+mistral,VHT,Sanitat (Vanguard),etf,Salut,Global,3.360904,1040.06,10.52
+mistral,XLV,Salut EUA,etf,Salut,Global,2.104797,350.27,3.54
+mistral,VIG,Dividends creixents (Vanguard),etf,Dividends,Global,2.5363,560.8,5.67
+mistral,NESN.SW,Nestlé,accio,Consum,Suïssa,6.557995,615.44,6.22
+mistral,PG,Procter & Gamble,accio,Consum,EUA,2.612089,421.17,4.26
+mistral,ADBE,Adobe,accio,Tecnologia,EUA,0.917315,175.22,1.77
+mistral,BABA,Alibaba,accio,Consum,Xina,0.939488,74.8,0.76
+mistral,NVDA,Nvidia,accio,Semiconductors,EUA,0.698147,81.85,0.83
