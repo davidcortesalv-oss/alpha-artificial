@@ -11,7 +11,7 @@
     "dataInici": "2026-07-09",
     "dataActual": "2026-12-15",
     "font": "real",
-    "generat": "2026-12-15T15:43+00:00",
+    "generat": "2026-12-16T03:58+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -14534,7 +14534,7 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "pendent",
+        "estat": "connectada",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat resi…"
       },
@@ -14544,7 +14544,7 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "pendent",
+        "estat": "connectada",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "(sense resposta: error HTTP 404 (404))"
       },
@@ -14554,7 +14554,7 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "pendent",
+        "estat": "connectada",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "A dues setmanes de tancar el torneig el 31/12/2026, realitzar operacions suposaria un cost de transacció del 0,1% que no compensa davant la incertesa actual del…"
       },
@@ -14564,7 +14564,7 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "pendent",
+        "estat": "connectada",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "Queden només dues setmanes i la cartera ja està prou diversificada i protegida. La meva última decisió va ser reduir XLV per prendre beneficis, però ara no té s…"
       },
@@ -14574,7 +14574,7 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "pendent",
+        "estat": "connectada",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
