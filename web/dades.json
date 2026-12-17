@@ -11,7 +11,7 @@
     "dataInici": "2026-07-09",
     "dataActual": "2026-12-15",
     "font": "real",
-    "generat": "2026-12-16T03:58+00:00",
+    "generat": "2026-12-17T01:55+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -305,7 +305,7 @@
       9377.1,
       9426.21,
       9398.32,
-      9334.01
+      9341.27
     ],
     "gpt": [
       9979.75,
@@ -404,7 +404,7 @@
       9370.53,
       9428.42,
       9409.34,
-      9297.03
+      9280.86
     ],
     "gemini": [
       9982.74,
@@ -503,7 +503,7 @@
       8712.92,
       8783.77,
       8715.09,
-      8655.05
+      8633.59
     ],
     "deepseek": [
       9983.74,
@@ -602,7 +602,7 @@
       9247.18,
       9298.59,
       9248.88,
-      9190.38
+      9188.5
     ],
     "mistral": [
       9979.75,
@@ -701,7 +701,7 @@
       9843.93,
       9913.05,
       9886.63,
-      9787.41
+      9787.27
     ],
     "index": [
       10000.0,
@@ -800,7 +800,7 @@
       9892.01,
       9982.61,
       9959.71,
-      9858.35
+      9821.7
     ]
   },
   "decisions": {
@@ -14534,7 +14534,7 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat resi…"
       },
@@ -14544,7 +14544,7 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "(sense resposta: error HTTP 404 (404))"
       },
@@ -14554,7 +14554,7 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "A dues setmanes de tancar el torneig el 31/12/2026, realitzar operacions suposaria un cost de transacció del 0,1% que no compensa davant la incertesa actual del…"
       },
@@ -14564,7 +14564,7 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "Queden només dues setmanes i la cartera ja està prou diversificada i protegida. La meva última decisió va ser reduir XLV per prendre beneficis, però ara no té s…"
       },
@@ -14574,7 +14574,7 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 30 · 2026-12-14",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
@@ -14596,19 +14596,19 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.4,
+      "volatilitat": 16.39,
       "max_caiguda": -10.95,
-      "sharpe": -1.0
+      "sharpe": -0.98
     },
     "gpt": {
-      "volatilitat": 21.38,
+      "volatilitat": 21.4,
       "max_caiguda": -14.33,
-      "sharpe": -0.76
+      "sharpe": -0.78
     },
     "gemini": {
-      "volatilitat": 20.5,
+      "volatilitat": 20.52,
       "max_caiguda": -17.16,
-      "sharpe": -1.72
+      "sharpe": -1.75
     },
     "deepseek": {
       "volatilitat": 18.0,
@@ -14621,9 +14621,9 @@
       "sharpe": -0.27
     },
     "index": {
-      "volatilitat": 19.58,
+      "volatilitat": 19.64,
       "max_caiguda": -9.68,
-      "sharpe": -0.09
+      "sharpe": -0.14
     }
   },
   "comissions": {
