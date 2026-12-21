@@ -6,12 +6,12 @@
     "maxPesEtf": 0.4,
     "maxPesAccio": 0.2,
     "moneda": "EUR",
-    "setmanes": 30,
-    "setmanaActual": 30,
+    "setmanes": 31,
+    "setmanaActual": 31,
     "dataInici": "2026-07-09",
-    "dataActual": "2026-12-18",
+    "dataActual": "2026-12-21",
     "font": "real",
-    "generat": "2026-12-19T00:53+00:00",
+    "generat": "2026-12-21T10:54+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -115,7 +115,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "models": [
     {
@@ -309,7 +310,8 @@
       9398.32,
       9341.27,
       9329.72,
-      9527.43
+      9527.43,
+      9557.28
     ],
     "gpt": [
       9979.75,
@@ -410,7 +412,8 @@
       9409.34,
       9280.86,
       9344.89,
-      9718.23
+      9718.23,
+      9746.91
     ],
     "gemini": [
       9982.74,
@@ -511,7 +514,8 @@
       8715.09,
       8633.59,
       8665.33,
-      8974.38
+      8974.38,
+      8991.09
     ],
     "deepseek": [
       9983.74,
@@ -612,7 +616,8 @@
       9248.88,
       9188.5,
       9174.58,
-      9427.8
+      9427.8,
+      9449.84
     ],
     "mistral": [
       9979.75,
@@ -713,7 +718,8 @@
       9886.63,
       9787.27,
       9801.42,
-      10066.02
+      10066.02,
+      10105.73
     ],
     "index": [
       10000.0,
@@ -814,7 +820,8 @@
       9959.71,
       9821.7,
       9878.94,
-      10325.15
+      10325.15,
+      10377.66
     ]
   },
   "decisions": {
@@ -1447,6 +1454,25 @@
           11
         ],
         "lectura_noticies": "El 'Santa rally' s'esvaeix i hi ha veus que avisen que la correcció pot no haver acabat ('els mercats encara no estan prou espantats'), mentre que la caiguda del petroli (titular 11) explica el mal comportament d'XLE aquesta setmana i no sembla un fenomen puntual sinó una tendència de fons en l'energia.",
+        "incidencia": false
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "nivell_risc": "moderat",
+        "confianca": 6,
+        "valor_cartera": 9557.28,
+        "rend_setmana": 1.69,
+        "justificacio": "Estem a l'últim tram del torneig: només queda una setmana més de mercat abans del tancament definitiu. En aquest punt, fer moviments especulatius d'última hora (perseguir el rally d'IA/semis que ja porta setmanes de pujades molt fortes, com AMD +22% o ORCL +24%) suposaria assumir un risc innecessari per intentar capturar un últim impuls, pagant a més el cost de transacció del 0,1% per canvis que amb prou feines tindran temps de materialitzar-se. La cartera actual ja està ben diversificada, amb exposició a renda variable (SPY, QQQ, VGK, XLV) que es beneficia de l'optimisme de mercat, i un coixí defensiu (IEF, SHY, GLD) que protegeix de sorpreses negatives d'última hora. Donat que les últimes dues setmanes amb aquesta mateixa filosofia de quietud han donat resultats positius (+recuperació), no veig arguments sòlids per trencar aquesta coherència just en l'última decisió del torneig. Preservar el que s'ha recuperat és ara la prioritat, no perseguir rendibilitat addicional amb canvis de risc.",
+        "operacions": null,
+        "noticies_clau": [
+          6,
+          7,
+          9,
+          11
+        ],
+        "lectura_noticies": "Morgan Stanley i altres veus apunten que els obstacles que frenaven les borses (selloff tecnològic, incertesa macro) s'han dissipat i que el S&P 500 encadenarà un quart any de creixement de beneficis de doble dígit, cosa que recolza mantenir l'exposició actual a renda variable EUA; en canvi, la pujada de tipus del BCE explica la feblesa puntual de VGK i no m'anima a ampliar-hi exposició en aquest tram final.",
         "incidencia": false
       }
     ],
@@ -2194,6 +2220,20 @@
         "confianca": 0,
         "valor_cartera": 9409.34,
         "rend_setmana": -2.34,
+        "justificacio": "(sense resposta: error HTTP 404 (404))",
+        "operacions": null,
+        "noticies_clau": [],
+        "lectura_noticies": "",
+        "incidencia": true
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "nivell_risc": "—",
+        "confianca": 0,
+        "valor_cartera": 9746.91,
+        "rend_setmana": 3.59,
         "justificacio": "(sense resposta: error HTTP 404 (404))",
         "operacions": null,
         "noticies_clau": [],
@@ -3323,6 +3363,20 @@
         ],
         "lectura_noticies": "Els titulars assenyalen que el mercat pateix pressió venedora a finals d'any i que la por encara no ha arribat del tot al seu nivell màxim, reflectint un sentiment de precaució generalitzada que aconsella no sobreoperar.",
         "incidencia": false
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "nivell_risc": "moderat",
+        "confianca": 6,
+        "valor_cartera": 8991.09,
+        "rend_setmana": 3.17,
+        "justificacio": "A una sola setmana del final del torneig (31/12/2026), realitzar qualsevol compravenda implicaria comissions innecessàries (0,1%) que erosionarien el valor de la cartera sense aportar un benefici estratègic clar.",
+        "operacions": null,
+        "noticies_clau": [],
+        "lectura_noticies": "Cap titular requereix una acció immediata a una setmana del tancament del torneig; el soroll macroeconòmic ja està totalment des comptat en els preus actuals de la cartera.",
+        "incidencia": false
       }
     ],
     "deepseek": [
@@ -4080,6 +4134,36 @@
         ],
         "lectura_noticies": "Els EUA cauen i el 'Santa rally' s'esvaeix (3), fet que confirma que el mercat no ajuda a curt termini. La pressió per bloquejar la venda de xips d'IA de Nvidia a la Xina i el sud-est asiàtic (7) és un risc geopolític que pesa sobre la tecnologia i els semiconductors. La nova onada de ciberatacs amb IA a agències americanes (5) afegeix incertesa. La resta de titulars (inflació Índia, Stellantis, Gemini, etc.) no afecten directament la meva cartera.",
         "incidencia": false
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "reajustar",
+        "nivell_risc": "moderat",
+        "confianca": 6,
+        "valor_cartera": 9449.84,
+        "rend_setmana": 2.17,
+        "justificacio": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+        "operacions": [
+          {
+            "vendre": "BIL",
+            "comprar": "QQQ",
+            "import": 431.52
+          },
+          {
+            "vendre": "GLD",
+            "comprar": "QQQ",
+            "import": 400.0
+          }
+        ],
+        "noticies_clau": [
+          4,
+          6,
+          7,
+          11
+        ],
+        "lectura_noticies": "El titular 4 (nova llei dels EUA per limitar l'accés de la IA xinesa als xips) és un vent de cua per als semiconductors nord-americans i per tant per QQQ i SMH. El 6 i el 7 (creixement d'beneficis de doble dígit del S&P 500 i Morgan Stanley dient que els obstacles per a les borses han desaparegut) reforcen mantenir exposició a renda variable EUA. El 11 pregunta si s'ha acabat la correcció tecnològica: el rebot setmanal de QQQ (+6,1%) i SOXX (+11,7%) suggereix que sí, almenys a curt termini. La resta de titulars (Japó, bo 10 anys, Enagás, Índia) no afecten directament els meus actius.",
+        "incidencia": false
       }
     ],
     "mistral": [
@@ -4744,6 +4828,20 @@
         "noticies_clau": [],
         "lectura_noticies": "",
         "incidencia": true
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "nivell_risc": "—",
+        "confianca": 0,
+        "valor_cartera": 10105.73,
+        "rend_setmana": 2.22,
+        "justificacio": "(sense resposta: error HTTP 402 (402))",
+        "operacions": null,
+        "noticies_clau": [],
+        "lectura_noticies": "",
+        "incidencia": true
       }
     ]
   },
@@ -5394,6 +5492,22 @@
           }
         ],
         "justificacio": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat residual. Retallo XLE a la meitat (de 8.1% a ~4%) perquè l'energia continua sent el sector més feble de la cartera i els titulars apunten a més pressió baixista en el petroli, i trasllado aquest capital a SHY, que ha demostrat ser l'actiu més estable i previsible de tota la cartera aquestes últimes setmanes. No toco la resta: SPY, VGK, QQQ i XLV mantenen una diversificació raonable i vendre'ls ara només generaria costos sense cap benefici clar a dues setmanes vista.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
+        "resultat": 1.69
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "confianca": 6,
+        "nivell_risc": "moderat",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "Estem a l'últim tram del torneig: només queda una setmana més de mercat abans del tancament definitiu. En aquest punt, fer moviments especulatius d'última hora (perseguir el rally d'IA/semis que ja porta setmanes de pujades molt fortes, com AMD +22% o ORCL +24%) suposaria assumir un risc innecessari per intentar capturar un últim impuls, pagant a més el cost de transacció del 0,1% per canvis que amb prou feines tindran temps de materialitzar-se. La cartera actual ja està ben diversificada, amb exposició a renda variable (SPY, QQQ, VGK, XLV) que es beneficia de l'optimisme de mercat, i un coixí defensiu (IEF, SHY, GLD) que protegeix de sorpreses negatives d'última hora. Donat que les últimes dues setmanes amb aquesta mateixa filosofia de quietud han donat resultats positius (+recuperació), no veig arguments sòlids per trencar aquesta coherència just en l'última decisió del torneig. Preservar el que s'ha recuperat és ara la prioritat, no perseguir rendibilitat addicional amb canvis de risc.",
         "context": null,
         "riscos": null,
         "expectativa": null,
@@ -6217,6 +6331,22 @@
       {
         "setmana": 30,
         "data": "2026-12-14",
+        "decisio": "mantenir",
+        "confianca": 0,
+        "nivell_risc": "—",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "(sense resposta: error HTTP 404 (404))",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
+        "resultat": 3.59
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
         "decisio": "mantenir",
         "confianca": 0,
         "nivell_risc": "—",
@@ -7456,6 +7586,22 @@
         "context": null,
         "riscos": null,
         "expectativa": null,
+        "resultat": 3.17
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "confianca": 6,
+        "nivell_risc": "moderat",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "A una sola setmana del final del torneig (31/12/2026), realitzar qualsevol compravenda implicaria comissions innecessàries (0,1%) que erosionarien el valor de la cartera sense aportar un benefici estratègic clar.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
         "resultat": null
       }
     ],
@@ -8276,6 +8422,38 @@
         "context": null,
         "riscos": null,
         "expectativa": null,
+        "resultat": 2.17
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "reajustar",
+        "confianca": 6,
+        "nivell_risc": "moderat",
+        "comprats": [
+          "QQQ"
+        ],
+        "venuts": [
+          "BIL",
+          "GLD"
+        ],
+        "mantinguts": [],
+        "operacions": [
+          {
+            "vendre": "BIL",
+            "comprar": "QQQ",
+            "import": 431.52
+          },
+          {
+            "vendre": "GLD",
+            "comprar": "QQQ",
+            "import": 400.0
+          }
+        ],
+        "justificacio": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
         "resultat": null
       }
     ],
@@ -9079,6 +9257,22 @@
         "context": null,
         "riscos": null,
         "expectativa": null,
+        "resultat": 2.22
+      },
+      {
+        "setmana": 31,
+        "data": "2026-12-21",
+        "decisio": "mantenir",
+        "confianca": 0,
+        "nivell_risc": "—",
+        "comprats": [],
+        "venuts": [],
+        "mantinguts": [],
+        "operacions": [],
+        "justificacio": "(sense resposta: error HTTP 402 (402))",
+        "context": null,
+        "riscos": null,
+        "expectativa": null,
         "resultat": null
       }
     ]
@@ -9091,8 +9285,8 @@
         "tipus": "etf",
         "sector": "Salut",
         "pais": "Global",
-        "pes": 22.2,
-        "valor": 2086
+        "pes": 21.4,
+        "valor": 2084
       },
       {
         "ticker": "SPY",
@@ -9101,7 +9295,7 @@
         "sector": "Índexs principals",
         "pais": "Global",
         "pes": 16.6,
-        "valor": 1559
+        "valor": 1619
       },
       {
         "ticker": "TLT",
@@ -9109,8 +9303,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 14.2,
-        "valor": 1340
+        "pes": 13.5,
+        "valor": 1313
       },
       {
         "ticker": "XLE",
@@ -9118,8 +9312,8 @@
         "tipus": "etf",
         "sector": "Energia",
         "pais": "Global",
-        "pes": 12.9,
-        "valor": 1215
+        "pes": 12.8,
+        "valor": 1252
       },
       {
         "ticker": "SMH",
@@ -9127,8 +9321,8 @@
         "tipus": "etf",
         "sector": "IA i semiconductors",
         "pais": "Global",
-        "pes": 11.2,
-        "valor": 1051
+        "pes": 12.0,
+        "valor": 1173
       },
       {
         "ticker": "QQQ",
@@ -9136,8 +9330,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 10.4,
-        "valor": 984
+        "pes": 10.8,
+        "valor": 1048
       },
       {
         "ticker": "RSP",
@@ -9145,8 +9339,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 7.4,
-        "valor": 698
+        "pes": 7.3,
+        "valor": 712
       },
       {
         "ticker": "NVDA",
@@ -9154,8 +9348,8 @@
         "tipus": "accio",
         "sector": "Semiconductors",
         "pais": "EUA",
-        "pes": 5.0,
-        "valor": 474
+        "pes": 5.5,
+        "valor": 533
       },
       {
         "ticker": "EFECTIU",
@@ -9163,8 +9357,8 @@
         "tipus": "efectiu",
         "sector": "Efectiu",
         "pais": "—",
-        "pes": 0.0,
-        "valor": 1
+        "pes": 0.1,
+        "valor": 11
       },
       {
         "ticker": "IBB",
@@ -9183,8 +9377,8 @@
         "tipus": "etf",
         "sector": "Salut",
         "pais": "Global",
-        "pes": 22.7,
-        "valor": 2135
+        "pes": 22.3,
+        "valor": 2133
       },
       {
         "ticker": "SPY",
@@ -9192,17 +9386,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 21.1,
-        "valor": 1983
-      },
-      {
-        "ticker": "VGK",
-        "nom": "Europa (Vanguard)",
-        "tipus": "etf",
-        "sector": "Mercats internacionals",
-        "pais": "Global",
-        "pes": 13.7,
-        "valor": 1290
+        "pes": 21.6,
+        "valor": 2059
       },
       {
         "ticker": "QQQ",
@@ -9210,8 +9395,17 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 13.0,
-        "valor": 1220
+        "pes": 13.6,
+        "valor": 1300
+      },
+      {
+        "ticker": "VGK",
+        "nom": "Europa (Vanguard)",
+        "tipus": "etf",
+        "sector": "Mercats internacionals",
+        "pais": "Global",
+        "pes": 13.4,
+        "valor": 1277
       },
       {
         "ticker": "SHY",
@@ -9219,8 +9413,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 11.7,
-        "valor": 1098
+        "pes": 11.5,
+        "valor": 1097
       },
       {
         "ticker": "GLD",
@@ -9228,8 +9422,8 @@
         "tipus": "etf",
         "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 8.2,
-        "valor": 774
+        "pes": 8.1,
+        "valor": 773
       },
       {
         "ticker": "IEF",
@@ -9237,8 +9431,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 5.4,
-        "valor": 510
+        "pes": 5.3,
+        "valor": 506
       },
       {
         "ticker": "XLE",
@@ -9246,8 +9440,8 @@
         "tipus": "etf",
         "sector": "Energia",
         "pais": "Global",
-        "pes": 4.0,
-        "valor": 381
+        "pes": 4.1,
+        "valor": 393
       },
       {
         "ticker": "EFECTIU",
@@ -9255,8 +9449,8 @@
         "tipus": "efectiu",
         "sector": "Efectiu",
         "pais": "—",
-        "pes": 0.1,
-        "valor": 6
+        "pes": 0.2,
+        "valor": 18
       }
     ],
     "gemini": [
@@ -9266,8 +9460,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 35.7,
-        "valor": 3112
+        "pes": 35.3,
+        "valor": 3174
       },
       {
         "ticker": "SCHD",
@@ -9275,8 +9469,8 @@
         "tipus": "etf",
         "sector": "Dividends",
         "pais": "Global",
-        "pes": 34.7,
-        "valor": 3026
+        "pes": 34.2,
+        "valor": 3080
       },
       {
         "ticker": "PDD",
@@ -9284,8 +9478,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "Xina",
-        "pes": 10.2,
-        "valor": 884
+        "pes": 10.0,
+        "valor": 896
       },
       {
         "ticker": "XLP",
@@ -9293,8 +9487,8 @@
         "tipus": "etf",
         "sector": "Defensius",
         "pais": "Global",
-        "pes": 7.0,
-        "valor": 607
+        "pes": 6.8,
+        "valor": 609
       },
       {
         "ticker": "PLTR",
@@ -9302,8 +9496,8 @@
         "tipus": "accio",
         "sector": "Tecnologia",
         "pais": "EUA",
-        "pes": 6.0,
-        "valor": 522
+        "pes": 6.7,
+        "valor": 603
       },
       {
         "ticker": "QCOM",
@@ -9311,8 +9505,8 @@
         "tipus": "accio",
         "sector": "Semiconductors",
         "pais": "EUA",
-        "pes": 4.9,
-        "valor": 426
+        "pes": 5.3,
+        "valor": 479
       },
       {
         "ticker": "SMH",
@@ -9320,8 +9514,8 @@
         "tipus": "etf",
         "sector": "IA i semiconductors",
         "pais": "Global",
-        "pes": 1.3,
-        "valor": 110
+        "pes": 1.4,
+        "valor": 123
       },
       {
         "ticker": "EFECTIU",
@@ -9340,8 +9534,17 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 19.8,
-        "valor": 1829
+        "pes": 20.1,
+        "valor": 1900
+      },
+      {
+        "ticker": "QQQ",
+        "nom": "Nasdaq 100",
+        "tipus": "etf",
+        "sector": "Índexs principals",
+        "pais": "Global",
+        "pes": 19.6,
+        "valor": 1853
       },
       {
         "ticker": "XLV",
@@ -9349,17 +9552,8 @@
         "tipus": "etf",
         "sector": "Salut",
         "pais": "Global",
-        "pes": 19.7,
-        "valor": 1820
-      },
-      {
-        "ticker": "GLD",
-        "nom": "Or físic (SPDR)",
-        "tipus": "etf",
-        "sector": "Metalls preciosos",
-        "pais": "Global",
         "pes": 19.2,
-        "valor": 1775
+        "valor": 1818
       },
       {
         "ticker": "VIG",
@@ -9368,25 +9562,16 @@
         "sector": "Dividends",
         "pais": "Global",
         "pes": 15.2,
-        "valor": 1405
+        "valor": 1435
       },
       {
-        "ticker": "QQQ",
-        "nom": "Nasdaq 100",
+        "ticker": "GLD",
+        "nom": "Or físic (SPDR)",
         "tipus": "etf",
-        "sector": "Índexs principals",
+        "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 10.4,
-        "valor": 959
-      },
-      {
-        "ticker": "BIL",
-        "nom": "Lletres del Tresor (1-3 mesos)",
-        "tipus": "etf",
-        "sector": "Renda fixa",
-        "pais": "Global",
-        "pes": 4.7,
-        "valor": 430
+        "pes": 14.5,
+        "valor": 1372
       },
       {
         "ticker": "XLE",
@@ -9395,7 +9580,7 @@
         "sector": "Energia",
         "pais": "Global",
         "pes": 4.3,
-        "valor": 395
+        "valor": 407
       },
       {
         "ticker": "MSFT",
@@ -9403,8 +9588,8 @@
         "tipus": "accio",
         "sector": "Tecnologia",
         "pais": "EUA",
-        "pes": 3.5,
-        "valor": 328
+        "pes": 3.6,
+        "valor": 345
       },
       {
         "ticker": "CVX",
@@ -9413,7 +9598,7 @@
         "sector": "Energia",
         "pais": "EUA",
         "pes": 3.3,
-        "valor": 306
+        "valor": 313
       },
       {
         "ticker": "EFECTIU",
@@ -9421,8 +9606,8 @@
         "tipus": "efectiu",
         "sector": "Efectiu",
         "pais": "—",
-        "pes": 0.0,
-        "valor": 3
+        "pes": 0.1,
+        "valor": 8
       }
     ],
     "mistral": [
@@ -9432,8 +9617,8 @@
         "tipus": "etf",
         "sector": "Índexs principals",
         "pais": "Global",
-        "pes": 18.6,
-        "valor": 1844
+        "pes": 18.9,
+        "valor": 1915
       },
       {
         "ticker": "USMV",
@@ -9442,7 +9627,7 @@
         "sector": "Defensius",
         "pais": "Global",
         "pes": 13.2,
-        "valor": 1308
+        "valor": 1329
       },
       {
         "ticker": "VHT",
@@ -9450,8 +9635,8 @@
         "tipus": "etf",
         "sector": "Salut",
         "pais": "Global",
-        "pes": 10.5,
-        "valor": 1040
+        "pes": 10.3,
+        "valor": 1037
       },
       {
         "ticker": "SMH",
@@ -9459,8 +9644,8 @@
         "tipus": "etf",
         "sector": "IA i semiconductors",
         "pais": "Global",
-        "pes": 7.8,
-        "valor": 771
+        "pes": 8.5,
+        "valor": 861
       },
       {
         "ticker": "GLD",
@@ -9468,8 +9653,8 @@
         "tipus": "etf",
         "sector": "Metalls preciosos",
         "pais": "Global",
-        "pes": 6.7,
-        "valor": 661
+        "pes": 6.5,
+        "valor": 660
       },
       {
         "ticker": "IEF",
@@ -9477,8 +9662,8 @@
         "tipus": "etf",
         "sector": "Renda fixa",
         "pais": "Global",
-        "pes": 6.4,
-        "valor": 634
+        "pes": 6.2,
+        "valor": 629
       },
       {
         "ticker": "NESN.SW",
@@ -9486,8 +9671,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "Suïssa",
-        "pes": 6.2,
-        "valor": 615
+        "pes": 5.9,
+        "valor": 597
       },
       {
         "ticker": "VIG",
@@ -9496,7 +9681,7 @@
         "sector": "Dividends",
         "pais": "Global",
         "pes": 5.7,
-        "valor": 561
+        "valor": 573
       },
       {
         "ticker": "XLE",
@@ -9504,8 +9689,8 @@
         "tipus": "etf",
         "sector": "Energia",
         "pais": "Global",
-        "pes": 5.3,
-        "valor": 527
+        "pes": 5.4,
+        "valor": 543
       },
       {
         "ticker": "VGK",
@@ -9513,8 +9698,8 @@
         "tipus": "etf",
         "sector": "Mercats internacionals",
         "pais": "Global",
-        "pes": 4.4,
-        "valor": 431
+        "pes": 4.2,
+        "valor": 427
       },
       {
         "ticker": "PG",
@@ -9522,8 +9707,8 @@
         "tipus": "accio",
         "sector": "Consum",
         "pais": "EUA",
-        "pes": 4.3,
-        "valor": 421
+        "pes": 4.2,
+        "valor": 425
       },
       {
         "ticker": "EWJ",
@@ -9532,7 +9717,7 @@
         "sector": "Mercats internacionals",
         "pais": "Global",
         "pes": 3.8,
-        "valor": 371
+        "valor": 380
       },
       {
         "ticker": "XLV",
@@ -9549,17 +9734,8 @@
         "tipus": "accio",
         "sector": "Tecnologia",
         "pais": "EUA",
-        "pes": 1.8,
-        "valor": 175
-      },
-      {
-        "ticker": "BABA",
-        "nom": "Alibaba",
-        "tipus": "accio",
-        "sector": "Consum",
-        "pais": "Xina",
-        "pes": 0.8,
-        "valor": 75
+        "pes": 1.7,
+        "valor": 176
       },
       {
         "ticker": "NVDA",
@@ -9567,8 +9743,17 @@
         "tipus": "accio",
         "sector": "Semiconductors",
         "pais": "EUA",
-        "pes": 0.8,
-        "valor": 82
+        "pes": 0.9,
+        "valor": 92
+      },
+      {
+        "ticker": "BABA",
+        "nom": "Alibaba",
+        "tipus": "accio",
+        "sector": "Consum",
+        "pais": "Xina",
+        "pes": 0.7,
+        "valor": 73
       },
       {
         "ticker": "EFECTIU",
@@ -9576,12 +9761,60 @@
         "tipus": "efectiu",
         "sector": "Efectiu",
         "pais": "—",
-        "pes": 0.2,
-        "valor": 20
+        "pes": 0.4,
+        "valor": 41
       }
     ]
   },
   "canvis": [
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "model": "deepseek",
+      "ticker": "BIL",
+      "accio": "reduït",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 431.52,
+      "motiu": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "model": "deepseek",
+      "ticker": "QQQ",
+      "accio": "augmentat",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 431.52,
+      "motiu": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "model": "deepseek",
+      "ticker": "GLD",
+      "accio": "reduït",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 400.0,
+      "motiu": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+      "impacte": 0.0
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "model": "deepseek",
+      "ticker": "QQQ",
+      "accio": "augmentat",
+      "pesAbans": null,
+      "pesDespres": null,
+      "import": 400.0,
+      "motiu": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i Morgan Stanley veient superats els obstacles, la renda variable EUA és on hi ha més recorregut immediat. Passo els 431 € de BIL (rendiment gairebé nul) i uns 400 € de GLD (l'or ha caigut un 10,7% aquest any i no ha protegit) a QQQ, que és el fons que millor ha capturat el rebot tecnològic i els semiconductors. Amb això QQQ pujaria fins a ~1.830 € (19,4% de la cartera, dins del límit del 40%), GLD baixaria a ~13,7% i BIL quedaria a zero. Mantinc SPY, XLV, VIG, XLE, MSFT i CVX perquè ja estan ben dimensionats i no vull sobreoperar en una setmana. Cost estimat de les dues operacions: ~0,8 €, negligible. Confio que aquesta rotació parcial cap a tecnologia aporti l'impuls final sense concentrar massa risc.",
+      "impacte": 0.0
+    },
     {
       "setmana": 30,
       "data": "2026-12-14",
@@ -9592,7 +9825,7 @@
       "pesDespres": null,
       "import": 380.0,
       "motiu": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat residual. Retallo XLE a la meitat (de 8.1% a ~4%) perquè l'energia continua sent el sector més feble de la cartera i els titulars apunten a més pressió baixista en el petroli, i trasllado aquest capital a SHY, que ha demostrat ser l'actiu més estable i previsible de tota la cartera aquestes últimes setmanes. No toco la resta: SPY, VGK, QQQ i XLV mantenen una diversificació raonable i vendre'ls ara només generaria costos sense cap benefici clar a dues setmanes vista.",
-      "impacte": 0.0
+      "impacte": 1.69
     },
     {
       "setmana": 30,
@@ -9604,7 +9837,7 @@
       "pesDespres": null,
       "import": 380.0,
       "motiu": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat residual. Retallo XLE a la meitat (de 8.1% a ~4%) perquè l'energia continua sent el sector més feble de la cartera i els titulars apunten a més pressió baixista en el petroli, i trasllado aquest capital a SHY, que ha demostrat ser l'actiu més estable i previsible de tota la cartera aquestes últimes setmanes. No toco la resta: SPY, VGK, QQQ i XLV mantenen una diversificació raonable i vendre'ls ara només generaria costos sense cap benefici clar a dues setmanes vista.",
-      "impacte": 0.0
+      "impacte": 1.69
     },
     {
       "setmana": 29,
@@ -9616,7 +9849,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
-      "impacte": -2.3
+      "impacte": -0.18
     },
     {
       "setmana": 29,
@@ -9628,7 +9861,7 @@
       "pesDespres": null,
       "import": 600.0,
       "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
-      "impacte": -2.3
+      "impacte": -0.18
     },
     {
       "setmana": 29,
@@ -9640,7 +9873,7 @@
       "pesDespres": null,
       "import": 300.0,
       "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
-      "impacte": -2.3
+      "impacte": -0.18
     },
     {
       "setmana": 29,
@@ -9652,7 +9885,7 @@
       "pesDespres": null,
       "import": 300.0,
       "motiu": "Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del 2,1%; a més, els titulars 8 i 10 suggereixen un entorn macro més fràgil que podria afectar el sector salut si hi ha una correcció general. Amb aquests diners compro GLD, que ha pujat un 5,3% i actua com a cobertura contra la incertesa macroeconòmica i la caiguda dels mercats (titular 12). També venc 300 € de MSFT (del 6,7% al 2,2%) perquè el titular 12 indica caigudes dels futurs tecnològics per preocupacions sobre la IA, i Microsoft ha caigut un 7,4% aquesta setmana; amb això compro XLE (energia), que puja un 3,5% i es beneficia de l'entorn inflacionista i de la fortalesa del petroli. Mantinc SPY i QQQ perquè són el nucli diversificat, i VIG perquè és un actiu defensiu amb dividends. No toco NVDA perquè la posició és negligible. Amb aquests moviments busco reduir la concentració en salut i tecnologia, augmentar la cobertura amb or i energia, i mantenir la prudència a 3 setmanes del final.",
-      "impacte": -2.3
+      "impacte": -0.18
     },
     {
       "setmana": 28,
@@ -14548,9 +14781,9 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 30 · 2026-12-14",
-        "ultimBriefing": "Amb només dues setmanes per al tancament, la prioritat ja no és buscar rendibilitat addicional sinó preservar el valor acumulat i minimitzar la volatilitat resi…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 31 · 2026-12-21",
+        "ultimBriefing": "Estem a l'últim tram del torneig: només queda una setmana més de mercat abans del tancament definitiu. En aquest punt, fer moviments especulatius d'última hora …"
       },
       {
         "id": "gpt",
@@ -14558,8 +14791,8 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 30 · 2026-12-14",
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "(sense resposta: error HTTP 404 (404))"
       },
       {
@@ -14568,9 +14801,9 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 30 · 2026-12-14",
-        "ultimBriefing": "A dues setmanes de tancar el torneig el 31/12/2026, realitzar operacions suposaria un cost de transacció del 0,1% que no compensa davant la incertesa actual del…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 31 · 2026-12-21",
+        "ultimBriefing": "A una sola setmana del final del torneig (31/12/2026), realitzar qualsevol compravenda implicaria comissions innecessàries (0,1%) que erosionarien el valor de l…"
       },
       {
         "id": "deepseek",
@@ -14578,9 +14811,9 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 30 · 2026-12-14",
-        "ultimBriefing": "Queden només dues setmanes i la cartera ja està prou diversificada i protegida. La meva última decisió va ser reduir XLV per prendre beneficis, però ara no té s…"
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 31 · 2026-12-21",
+        "ultimBriefing": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i M…"
       },
       {
         "id": "mistral",
@@ -14588,8 +14821,8 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "pendent",
-        "ultimaExecucio": "Setmana 30 · 2026-12-14",
+        "estat": "connectada",
+        "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
     ],
@@ -14610,50 +14843,50 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.6,
+      "volatilitat": 16.52,
       "max_caiguda": -10.95,
-      "sharpe": -0.64
+      "sharpe": -0.59
     },
     "gpt": {
-      "volatilitat": 22.19,
+      "volatilitat": 22.08,
       "max_caiguda": -14.33,
-      "sharpe": -0.2
+      "sharpe": -0.16
     },
     "gemini": {
-      "volatilitat": 21.17,
+      "volatilitat": 21.07,
       "max_caiguda": -17.16,
-      "sharpe": -1.19
+      "sharpe": -1.16
     },
     "deepseek": {
-      "volatilitat": 18.38,
+      "volatilitat": 18.3,
       "max_caiguda": -12.19,
-      "sharpe": -0.71
+      "sharpe": -0.67
     },
     "mistral": {
-      "volatilitat": 15.42,
+      "volatilitat": 15.36,
       "max_caiguda": -7.52,
-      "sharpe": 0.22
+      "sharpe": 0.28
     },
     "index": {
-      "volatilitat": 20.77,
+      "volatilitat": 20.68,
       "max_caiguda": -9.68,
-      "sharpe": 0.5
+      "sharpe": 0.56
     }
   },
   "comissions": {
     "gpt": 34.09,
     "claude": 20.97,
     "gemini": 59.99,
-    "deepseek": 49.24,
+    "deepseek": 50.9,
     "mistral": 15.72
   },
   "dividends": {
-    "mistral": 19.58,
-    "claude": 13.16,
+    "mistral": 40.78,
+    "claude": 25.24,
     "gemini": 39.27,
-    "gpt": 5.97,
-    "deepseek": 11.22,
-    "index": 25.0
+    "gpt": 16.5,
+    "deepseek": 17.32,
+    "index": 58.24
   },
   "consens": [
     {
@@ -14668,15 +14901,15 @@
         },
         {
           "model": "claude",
-          "pes": 21.1
+          "pes": 21.6
         },
         {
           "model": "deepseek",
-          "pes": 19.8
+          "pes": 20.1
         },
         {
           "model": "mistral",
-          "pes": 18.6
+          "pes": 18.9
         }
       ]
     },
@@ -14688,15 +14921,15 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 22.2
+          "pes": 21.4
         },
         {
           "model": "claude",
-          "pes": 22.7
+          "pes": 22.3
         },
         {
           "model": "deepseek",
-          "pes": 19.7
+          "pes": 19.2
         },
         {
           "model": "mistral",
@@ -14712,11 +14945,11 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 12.9
+          "pes": 12.8
         },
         {
           "model": "claude",
-          "pes": 4.0
+          "pes": 4.1
         },
         {
           "model": "deepseek",
@@ -14724,27 +14957,7 @@
         },
         {
           "model": "mistral",
-          "pes": 5.3
-        }
-      ]
-    },
-    {
-      "ticker": "GLD",
-      "nom": "Or físic (SPDR)",
-      "tipus": "etf",
-      "sector": "Metalls preciosos",
-      "models": [
-        {
-          "model": "claude",
-          "pes": 8.2
-        },
-        {
-          "model": "deepseek",
-          "pes": 19.2
-        },
-        {
-          "model": "mistral",
-          "pes": 6.7
+          "pes": 5.4
         }
       ]
     },
@@ -14756,15 +14969,35 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 10.4
+          "pes": 10.8
         },
         {
           "model": "claude",
-          "pes": 13.0
+          "pes": 13.6
         },
         {
           "model": "deepseek",
-          "pes": 10.4
+          "pes": 19.6
+        }
+      ]
+    },
+    {
+      "ticker": "GLD",
+      "nom": "Or físic (SPDR)",
+      "tipus": "etf",
+      "sector": "Metalls preciosos",
+      "models": [
+        {
+          "model": "claude",
+          "pes": 8.1
+        },
+        {
+          "model": "deepseek",
+          "pes": 14.5
+        },
+        {
+          "model": "mistral",
+          "pes": 6.5
         }
       ]
     },
@@ -14776,15 +15009,15 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 11.2
+          "pes": 12.0
         },
         {
           "model": "gemini",
-          "pes": 1.3
+          "pes": 1.4
         },
         {
           "model": "mistral",
-          "pes": 7.8
+          "pes": 8.5
         }
       ]
     },
@@ -14796,11 +15029,11 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 7.4
+          "pes": 7.3
         },
         {
           "model": "gemini",
-          "pes": 35.7
+          "pes": 35.3
         }
       ]
     },
@@ -14828,11 +15061,11 @@
       "models": [
         {
           "model": "claude",
-          "pes": 13.7
+          "pes": 13.4
         },
         {
           "model": "mistral",
-          "pes": 4.4
+          "pes": 4.2
         }
       ]
     },
@@ -14844,11 +15077,11 @@
       "models": [
         {
           "model": "claude",
-          "pes": 5.4
+          "pes": 5.3
         },
         {
           "model": "mistral",
-          "pes": 6.4
+          "pes": 6.2
         }
       ]
     },
@@ -14860,11 +15093,11 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 5.0
+          "pes": 5.5
         },
         {
           "model": "mistral",
-          "pes": 0.8
+          "pes": 0.9
         }
       ]
     },
@@ -14876,7 +15109,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 34.7
+          "pes": 34.2
         }
       ]
     },
@@ -14888,7 +15121,7 @@
       "models": [
         {
           "model": "gpt",
-          "pes": 14.2
+          "pes": 13.5
         }
       ]
     },
@@ -14912,7 +15145,7 @@
       "models": [
         {
           "model": "claude",
-          "pes": 11.7
+          "pes": 11.5
         }
       ]
     },
@@ -14924,7 +15157,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 10.5
+          "pes": 10.3
         }
       ]
     },
@@ -14936,7 +15169,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 10.2
+          "pes": 10.0
         }
       ]
     },
@@ -14948,19 +15181,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 7.0
-        }
-      ]
-    },
-    {
-      "ticker": "NESN.SW",
-      "nom": "Nestlé",
-      "tipus": "accio",
-      "sector": "Consum",
-      "models": [
-        {
-          "model": "mistral",
-          "pes": 6.2
+          "pes": 6.8
         }
       ]
     },
@@ -14972,7 +15193,19 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 6.0
+          "pes": 6.7
+        }
+      ]
+    },
+    {
+      "ticker": "NESN.SW",
+      "nom": "Nestlé",
+      "tipus": "accio",
+      "sector": "Consum",
+      "models": [
+        {
+          "model": "mistral",
+          "pes": 5.9
         }
       ]
     },
@@ -14984,19 +15217,7 @@
       "models": [
         {
           "model": "gemini",
-          "pes": 4.9
-        }
-      ]
-    },
-    {
-      "ticker": "BIL",
-      "nom": "Lletres del Tresor (1-3 mesos)",
-      "tipus": "etf",
-      "sector": "Renda fixa",
-      "models": [
-        {
-          "model": "deepseek",
-          "pes": 4.7
+          "pes": 5.3
         }
       ]
     },
@@ -15008,7 +15229,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 4.3
+          "pes": 4.2
         }
       ]
     },
@@ -15032,7 +15253,7 @@
       "models": [
         {
           "model": "deepseek",
-          "pes": 3.5
+          "pes": 3.6
         }
       ]
     },
@@ -15056,7 +15277,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 1.8
+          "pes": 1.7
         }
       ]
     },
@@ -15068,7 +15289,7 @@
       "models": [
         {
           "model": "mistral",
-          "pes": 0.8
+          "pes": 0.7
         }
       ]
     },
@@ -15088,120 +15309,179 @@
   "exposicio": {
     "gpt": {
       "sectors": {
-        "Índexs principals": 34.4,
-        "Salut": 22.2,
-        "Renda fixa": 14.2,
-        "Energia": 12.9,
-        "IA i semiconductors": 11.2,
-        "Semiconductors": 5.0,
-        "Efectiu": 0.0
+        "Índexs principals": 34.7,
+        "Salut": 21.4,
+        "Renda fixa": 13.5,
+        "Energia": 12.8,
+        "IA i semiconductors": 12.0,
+        "Semiconductors": 5.5,
+        "Efectiu": 0.1
       },
       "paisos": {
-        "Global": 94.9,
-        "EUA": 5.0,
-        "—": 0.0
+        "Global": 94.4,
+        "EUA": 5.5,
+        "—": 0.1
       },
       "tipus": {
-        "Fons (ETFs)": 94.9,
-        "Accions": 5.0,
-        "Efectiu": 0.0
+        "Fons (ETFs)": 94.4,
+        "Accions": 5.5,
+        "Efectiu": 0.1
       }
     },
     "claude": {
       "sectors": {
-        "Índexs principals": 34.1,
-        "Salut": 22.7,
-        "Renda fixa": 17.1,
-        "Mercats internacionals": 13.7,
-        "Metalls preciosos": 8.2,
-        "Energia": 4.0,
-        "Efectiu": 0.1
+        "Índexs principals": 35.2,
+        "Salut": 22.3,
+        "Renda fixa": 16.8,
+        "Mercats internacionals": 13.4,
+        "Metalls preciosos": 8.1,
+        "Energia": 4.1,
+        "Efectiu": 0.2
       },
       "paisos": {
-        "Global": 99.8,
-        "—": 0.1
+        "Global": 99.9,
+        "—": 0.2
       },
       "tipus": {
-        "Fons (ETFs)": 99.8,
-        "Efectiu": 0.1
+        "Fons (ETFs)": 99.9,
+        "Efectiu": 0.2
       }
     },
     "gemini": {
       "sectors": {
-        "Índexs principals": 35.7,
-        "Dividends": 34.7,
-        "Consum": 10.2,
-        "Defensius": 7.0,
-        "Tecnologia": 6.0,
-        "Semiconductors": 4.9,
-        "IA i semiconductors": 1.3,
+        "Índexs principals": 35.3,
+        "Dividends": 34.2,
+        "Consum": 10.0,
+        "Defensius": 6.8,
+        "Tecnologia": 6.7,
+        "Semiconductors": 5.3,
+        "IA i semiconductors": 1.4,
         "Efectiu": 0.3
       },
       "paisos": {
-        "Global": 78.7,
-        "EUA": 10.9,
-        "Xina": 10.2,
+        "Global": 77.7,
+        "EUA": 12.0,
+        "Xina": 10.0,
         "—": 0.3
       },
       "tipus": {
-        "Fons (ETFs)": 78.7,
-        "Accions": 21.1,
+        "Fons (ETFs)": 77.7,
+        "Accions": 22.0,
         "Efectiu": 0.3
       }
     },
     "deepseek": {
       "sectors": {
-        "Índexs principals": 30.2,
-        "Salut": 19.7,
-        "Metalls preciosos": 19.2,
+        "Índexs principals": 39.7,
+        "Salut": 19.2,
         "Dividends": 15.2,
+        "Metalls preciosos": 14.5,
         "Energia": 7.6,
-        "Renda fixa": 4.7,
-        "Tecnologia": 3.5,
-        "Efectiu": 0.0
+        "Tecnologia": 3.6,
+        "Efectiu": 0.1
       },
       "paisos": {
-        "Global": 93.3,
-        "EUA": 6.8,
-        "—": 0.0
+        "Global": 92.9,
+        "EUA": 6.9,
+        "—": 0.1
       },
       "tipus": {
-        "Fons (ETFs)": 93.3,
-        "Accions": 6.8,
-        "Efectiu": 0.0
+        "Fons (ETFs)": 92.9,
+        "Accions": 6.9,
+        "Efectiu": 0.1
       }
     },
     "mistral": {
       "sectors": {
-        "Índexs principals": 18.6,
-        "Salut": 14.0,
+        "Índexs principals": 18.9,
+        "Salut": 13.8,
         "Defensius": 13.2,
-        "Consum": 11.3,
-        "Mercats internacionals": 8.2,
-        "IA i semiconductors": 7.8,
-        "Metalls preciosos": 6.7,
-        "Renda fixa": 6.4,
+        "Consum": 10.8,
+        "IA i semiconductors": 8.5,
+        "Mercats internacionals": 8.0,
+        "Metalls preciosos": 6.5,
+        "Renda fixa": 6.2,
         "Dividends": 5.7,
-        "Energia": 5.3,
-        "Tecnologia": 1.8,
-        "Semiconductors": 0.8,
-        "Efectiu": 0.2
+        "Energia": 5.4,
+        "Tecnologia": 1.7,
+        "Semiconductors": 0.9,
+        "Efectiu": 0.4
       },
       "paisos": {
-        "Global": 85.9,
-        "EUA": 6.9,
-        "Suïssa": 6.2,
-        "Xina": 0.8,
-        "—": 0.2
+        "Global": 86.2,
+        "EUA": 6.8,
+        "Suïssa": 5.9,
+        "Xina": 0.7,
+        "—": 0.4
       },
       "tipus": {
-        "Fons (ETFs)": 85.9,
-        "Accions": 13.9,
-        "Efectiu": 0.2
+        "Fons (ETFs)": 86.2,
+        "Accions": 13.4,
+        "Efectiu": 0.4
       }
     }
   },
   "titulars": [
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Higher yields are only half the story. Why bond pros see more upside in 2027"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Dealing with the stronger dollar"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Explainer-How a new US bill aims to limit chip access for China’s AI giants"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Five things to watch in markets in the week ahead"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "S&P 500 headed for a fourth straight year of double-digit earnings growth"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next."
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Enagás descuenta en el Ibex un ajuste a la baja en su remuneración"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "European Central Bank follows Fed with rate hike after surprise UK hold"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "Is the tech sell-off over?"
+    },
+    {
+      "setmana": 31,
+      "data": "2026-12-21",
+      "titular": "India stocks lower at close of trade; Nifty 50 down 0.67%"
+    },
     {
       "setmana": 30,
       "data": "2026-12-14",
