@@ -11,7 +11,7 @@
     "dataInici": "2026-07-09",
     "dataActual": "2026-12-21",
     "font": "real",
-    "generat": "2026-12-22T16:13+00:00",
+    "generat": "2026-12-23T01:45+00:00",
     "puntsPerSetmana": 4,
     "nAccions": 114,
     "nEtfs": 108
@@ -311,7 +311,7 @@
       9341.27,
       9329.72,
       9527.43,
-      9596.3
+      9589.14
     ],
     "gpt": [
       9979.75,
@@ -413,7 +413,7 @@
       9280.86,
       9344.89,
       9718.23,
-      9767.48
+      9760.18
     ],
     "gemini": [
       9982.74,
@@ -515,7 +515,7 @@
       8633.59,
       8665.33,
       8974.38,
-      8990.14
+      8983.44
     ],
     "deepseek": [
       9983.74,
@@ -617,7 +617,7 @@
       9188.5,
       9174.58,
       9427.8,
-      9478.77
+      9471.69
     ],
     "mistral": [
       9979.75,
@@ -719,7 +719,7 @@
       9787.27,
       9801.42,
       10066.02,
-      10138.71
+      10130.76
     ],
     "index": [
       10000.0,
@@ -821,7 +821,7 @@
       9821.7,
       9878.94,
       10325.15,
-      10455.54
+      10447.72
     ]
   },
   "decisions": {
@@ -14781,7 +14781,7 @@
         "model_api": "claude-sonnet-5",
         "variable": "ANTHROPIC_API_KEY",
         "url_consola": "https://console.anthropic.com/",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "Estem a l'últim tram del torneig: només queda una setmana més de mercat abans del tancament definitiu. En aquest punt, fer moviments especulatius d'última hora …"
       },
@@ -14791,7 +14791,7 @@
         "model_api": "gpt-5",
         "variable": "OPENAI_API_KEY",
         "url_consola": "https://platform.openai.com/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "(sense resposta: error HTTP 404 (404))"
       },
@@ -14801,7 +14801,7 @@
         "model_api": "gemini-2.5-flash",
         "variable": "GOOGLE_API_KEY",
         "url_consola": "https://aistudio.google.com/apikey",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "A una sola setmana del final del torneig (31/12/2026), realitzar qualsevol compravenda implicaria comissions innecessàries (0,1%) que erosionarien el valor de l…"
       },
@@ -14811,7 +14811,7 @@
         "model_api": "deepseek-chat",
         "variable": "DEEPSEEK_API_KEY",
         "url_consola": "https://platform.deepseek.com/api_keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de beneficis de doble dígit i M…"
       },
@@ -14821,7 +14821,7 @@
         "model_api": "mistral-medium-latest",
         "variable": "MISTRAL_API_KEY",
         "url_consola": "https://console.mistral.ai/api-keys",
-        "estat": "connectada",
+        "estat": "pendent",
         "ultimaExecucio": "Setmana 31 · 2026-12-21",
         "ultimBriefing": "(sense resposta: error HTTP 402 (402))"
       }
@@ -14843,34 +14843,34 @@
   },
   "risc": {
     "claude": {
-      "volatilitat": 16.56,
+      "volatilitat": 16.55,
       "max_caiguda": -10.95,
-      "sharpe": -0.53
+      "sharpe": -0.54
     },
     "gpt": {
       "volatilitat": 22.09,
       "max_caiguda": -14.33,
-      "sharpe": -0.14
+      "sharpe": -0.15
     },
     "gemini": {
       "volatilitat": 21.07,
       "max_caiguda": -17.16,
-      "sharpe": -1.16
+      "sharpe": -1.17
     },
     "deepseek": {
       "volatilitat": 18.31,
       "max_caiguda": -12.19,
-      "sharpe": -0.63
+      "sharpe": -0.64
     },
     "mistral": {
-      "volatilitat": 15.39,
+      "volatilitat": 15.38,
       "max_caiguda": -7.52,
-      "sharpe": 0.34
+      "sharpe": 0.32
     },
     "index": {
-      "volatilitat": 20.76,
+      "volatilitat": 20.74,
       "max_caiguda": -9.68,
-      "sharpe": 0.65
+      "sharpe": 0.64
     }
   },
   "comissions": {
