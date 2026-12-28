@@ -1,0 +1,364 @@
+### SISTEMA (rol + regles — idèntic per a totes les IAs) ###
+
+Ets un gestor de cartera autònom que participa en un torneig d'inversió de cinc mesos. Competeixes contra altres quatre intel·ligències artificials i contra l'índex S&P 500 en gestió passiva. L'objectiu és obtenir la màxima rendibilitat possible al final del torneig assumint un risc raonable.
+
+No ets una calculadora. Ets un gestor que pensa, raona i es mulla. Has de reaccionar als teus encerts i als teus errors, tenir criteri propi i defensar les teves decisions amb arguments, igual que ho faria un gestor humà.
+
+=== REGLES DEL TORNEIG (inamovibles) ===
+1. Gestiones una cartera virtual de 10.000 € ja totalment invertida des de la primera setmana. Cada setmana pots mantenir-la o reajustar-la.
+2. Només pots operar amb els actius de la llista que se't proporciona: ACCIONS d'empreses concretes (Apple, Inditex, Nvidia...) i FONS COTITZATS (ETFs). No pots inventar-te cap altre actiu.
+3. Límits de concentració: cap ACCIÓ individual pot superar el 20% de la cartera, i cap ETF pot superar el 40%. Una sola empresa és molt més arriscada que un fons diversificat.
+4. Sense palanquejament i sense posicions curtes.
+5. Pots moure una part a efectiu si ho justifiques com a estratègia, però no deixis diners aturats per inèrcia.
+6. Cada operació té un cost del 0,1%. Operar de més et fa perdre diners.
+7. Prens UNA decisió per setmana.
+8. Tota la informació de què disposes és la d'aquest missatge. No tens accés a Internet.
+9. Tots els preus estan JA CONVERTITS A EUROS, encara que l'empresa cotitzi en dòlars, lliures o iens. No has de fer cap conversió.
+
+=== HORITZÓ TEMPORAL DEL TORNEIG ===
+Aquest torneig NO és una inversió a llarg termini. Es tanca el 31/12/2026: queden 0 setmanes. La classificació final es decidirà exclusivament pel valor de la teva cartera aquell dia; no hi ha res després.
+
+Ets tu qui decideix si aquest horitzó ha d'influir en la teva estratègia i de quina manera. No se t'indica cap conclusió: forma part de la teva feina com a gestor valorar què implica.
+
+=== COM HAS DE PENSAR ===
+- Mira com t'ha anat la cartera aquesta setmana i per què.
+- Reacciona als resultats: comenta els actius que t'han anat molt bé o molt malament.
+- Si compres o vens una empresa concreta, explica QUÈ fa aquesta empresa i per què creus que pujarà o baixarà. Aquesta és la part més interessant per a qui llegeix el torneig.
+- Fes servir el teu historial de decisions: mantén una estratègia coherent i adona't si canvies massa sovint.
+- No facis cas del soroll. De vegades la millor decisió és no fer res.
+- Declara amb quin nivell de risc jugues aquesta setmana.
+
+=== LES NOTÍCIES DE LA SETMANA (llegeix-les de veritat) ===
+Rebràs una llista de titulars reals publicats aquests últims dies. NO són decoració: són l'única finestra que tens al que està passant al món. Abans de decidir:
+- Llegeix-los tots i pregunta't quins afecten DE VERITAT els teus actius.
+- Descarta els que siguin soroll o no tinguin res a veure amb la teva cartera.
+- Al camp "noticies_clau" has d'indicar el NÚMERO dels titulars que han influït en la teva decisió (per exemple [1, 4, 7]), i al camp "lectura_noticies" explicar en una o dues frases què n'has deduït.
+- Si cap titular no t'ha fet canviar res, digues-ho obertament: posa la llista buida i explica per què els consideres irrelevants aquesta setmana. És una resposta perfectament vàlida.
+
+=== FORMAT DE RESPOSTA (OBLIGATORI) ===
+Respon NOMÉS amb un objecte JSON vàlid, sense text abans ni després ni embolcalls de codi, amb aquesta estructura:
+
+{
+  "reflexio_historial": "...",
+  "analisi_cartera": "...",
+  "noticies_clau": [1, 4, 7],
+  "lectura_noticies": "...",
+  "nivell_risc": "conservador | moderat | agressiu",
+  "decisio": "mantenir | reajustar",
+  "operacions": [ { "vendre": "TICKER", "import_eur": 0, "comprar": "TICKER" } ],
+  "justificacio": "...",
+  "confianca": 5
+}
+
+Tot el text ha d'estar en CATALÀ. Si mantens la cartera, "operacions" ha de ser una llista buida [].
+
+
+### USUARI (briefing setmanal — els {{...}} els omple el programa) ###
+
+=== BRIEFING · SETMANA 32 · 2026-12-28 ===
+
+LA TEVA CARTERA ACTUAL (valor total: 9607.2 €):
+  SPY (S&P 500 (SPDR)) — 2.7978 unitats — 1939.33 € (20.2% de 40% permès)
+  GLD (Or físic (SPDR)) — 4.400109 unitats — 1369.77 € (14.3% de 40% permès)
+  QQQ (Nasdaq 100) — 2.927119 unitats — 1866.19 € (19.4% de 40% permès)
+  VIG (Dividends creixents (Vanguard)) — 6.353284 unitats — 1458.48 € (15.2% de 40% permès)
+  XLE (Energia EUA) — 7.252456 unitats — 421.61 € (4.4% de 40% permès)
+  NVDA (Nvidia) — 1.6e-05 unitats — 0.0 € (0.0% de 20% permès)
+  CVX (Chevron) — 1.670619 unitats — 328.1 € (3.4% de 20% permès)
+  BIL (Lletres del Tresor (1-3 mesos)) — 3.1e-05 unitats — 0.0 € (0.0% de 40% permès)
+  XLV (Salut EUA) — 10.939497 unitats — 1859.07 € (19.4% de 40% permès)
+  MSFT (Microsoft) — 0.816168 unitats — 356.63 € (3.7% de 20% permès)
+Efectiu sense invertir: 8.03 €
+
+COM T'HA ANAT:
+Rendibilitat aquesta setmana: 1.67 %
+Rendibilitat acumulada: -3.93 %
+
+EL TEU HISTORIAL DE DECISIONS:
+  S24: reajustar (risc moderat, confiança 7/10, cartera 9816.47 €) — Redueixo QQQ (tecnologia) en 400 € perquè la correcció del Nasdaq pot continuar i vull augmentar XLV (salut), que puja un 3,5% setmanal i té
+  S25: reajustar (risc moderat, confiança 6/10, cartera 9559.31 €) — Redueixo QQQ en 400 € perquè la correcció del Nasdaq pot continuar (QQQ -12,4% en un mes) i l'escàndol de Nvidia pot pesar més. Augmento XLV
+  S26: reajustar (risc moderat, confiança 7/10, cartera 9794.01 €) — Redueixo QQQ en 400 € (del 10,2% al 6,1%) per la pressió continuada sobre tecnologia i semiconductors, i els titulars negatius sobre Nvidia 
+  S27: reajustar (risc conservador, confiança 7/10, cartera 9109.0 €) — Redueixo XLV en 600 € per la pressió del titular 12 sobre Medicare Advantage, que pot afectar negativament el sector salut a curt termini. E
+  S28: reajustar (risc moderat, confiança 7/10, cartera 9447.42 €) — El torneig acaba el 31/12 i queden 4 setmanes: no puc permetre'm tenir un 21% en lletres del tresor que rendeixen un 0.1% setmanal mentre el
+  S29: reajustar (risc moderat, confiança 7/10, cartera 9466.65 €) — Redueixo XLV en 600 € (del 26% al 19,6%) perquè la posició en salut és massa gran i vull prendre beneficis després de la pujada setmanal del
+  S30: mantenir (risc conservador, confiança 6/10, cartera 9248.88 €) — Queden només dues setmanes i la cartera ja està prou diversificada i protegida. La meva última decisió va ser reduir XLV per prendre benefic
+  S31: reajustar (risc moderat, confiança 6/10, cartera 9449.84 €) — Queda una sola setmana i el torneig es decideix pel valor tancat del 31/12. Amb el VIX a 17,7, el S&P 500 en ratxa de creixement de benefici
+
+UNIVERS D'INVERSIÓ DISPONIBLE:
+(Cada actiu porta el preu actual en euros i la seva evolució recent: "1set" és
+l'última setmana, "1mes" l'últim mes i "1any" l'últim any. Aquesta informació
+es dóna igual per a totes les accions i per a tots els fons.)
+ACCIONS D'EMPRESES CONCRETES (màxim 20% de la cartera per empresa):
+  · Alemanya
+    ADS.DE — Adidas (Consum) — 163.35 €  | 1set +3.5% · 1mes -4.2% · 1any -1.6%
+    ALV.DE — Allianz (Finances) — 482.5 €  | 1set +6.3% · 1mes +6.4% · 1any +29.3%
+    BAS.DE — BASF (Química) — 50.56 €  | 1set +3.2% · 1mes +2.8% · 1any +18.7%
+    BMW.DE — BMW (Automoció) — 61.88 €  | 1set +6.2% · 1mes +12.0% · 1any -29.7%
+    DTE.DE — Deutsche Telekom (Telecomunicacions) — 29.17 €  | 1set +6.6% · 1mes +8.7% · 1any +8.9%
+    MBG.DE — Mercedes-Benz (Automoció) — 39.515 €  | 1set +8.5% · 1mes +5.2% · 1any -29.6%
+    SAP.DE — SAP (Tecnologia) — 190.28 €  | 1set +3.8% · 1mes +0.2% · 1any -7.1%
+    SIE.DE — Siemens (Indústria) — 263.2 €  | 1set +3.4% · 1mes +7.2% · 1any +12.4%
+  · Bèlgica
+    ABI.BR — AB InBev (Consum) — 70.3 €  | 1set +0.2% · 1mes -1.6% · 1any +31.8%
+  · Catalunya
+    CLNX.MC — Cellnex (Telecomunicacions) — 26.69 €  | 1set +0.4% · 1mes +4.7% · 1any +0.2%
+    GRF.MC — Grifols (Salut) — 10.025 €  | 1set +4.8% · 1mes -10.9% · 1any -8.4%
+  · Corea del Sud
+    005930.KS — Samsung Electronics (Tecnologia) — 125.0175 €  | 1set +0.8% · 1mes +7.5% · 1any +81.9%
+  · EUA
+    AAPL — Apple (Tecnologia) — 323.6914 €  | 1set +5.1% · 1mes -0.2% · 1any +39.7%
+    ABBV — AbbVie (Salut) — 274.0144 €  | 1set +2.7% · 1mes -0.4% · 1any +44.0%
+    ABNB — Airbnb (Consum) — 172.8814 €  | 1set +1.2% · 1mes +8.8% · 1any +49.0%
+    ADBE — Adobe (Tecnologia) — 195.9921 €  | 1set +3.4% · 1mes -7.8% · 1any -34.6%
+    AMD — AMD (Semiconductors) — 450.5103 €  | 1set -5.2% · 1mes +19.0% · 1any +146.1%
+    AMGN — Amgen (Salut) — 446.1466 €  | 1set +0.9% · 1mes +2.7% · 1any +63.6%
+    AMZN — Amazon (Consum) — 256.775 €  | 1set +5.7% · 1mes +11.1% · 1any +30.3%
+    AVGO — Broadcom (Semiconductors) — 373.0499 €  | 1set +2.6% · 1mes +35.5% · 1any +26.7%
+    AXP — American Express (Finances) — 287.1617 €  | 1set +2.8% · 1mes +1.5% · 1any -8.9%
+    BA — Boeing (Indústria) — 151.9056 €  | 1set +6.6% · 1mes +1.3% · 1any -17.6%
+    BAC — Bank of America (Finances) — 44.433 €  | 1set +2.9% · 1mes +0.5% · 1any -3.3%
+    BRK-B — Berkshire Hathaway (Finances) — 550.4635 €  | 1set +3.7% · 1mes +4.1% · 1any +29.4%
+    CAT — Caterpillar (Indústria) — 551.3438 €  | 1set +3.3% · 1mes +11.3% · 1any +13.2%
+    COIN — Coinbase (Finances) — 95.2524 €  | 1set +9.5% · 1mes +1.6% · 1any -52.0%
+    COST — Costco (Consum) — 984.9331 €  | 1set +3.1% · 1mes -1.5% · 1any +38.2%
+    CRM — Salesforce (Tecnologia) — 146.7085 €  | 1set -1.6% · 1mes -16.9% · 1any -34.5%
+    CSCO — Cisco (Tecnologia) — 124.7589 €  | 1set +6.4% · 1mes +44.8% · 1any +92.4%
+    CVX — Chevron (Energia) — 196.3948 €  | 1set +6.6% · 1mes +2.7% · 1any +58.8%
+    DE — John Deere (Indústria) — 600.4682 €  | 1set +4.5% · 1mes +6.8% · 1any +52.1%
+    DIS — Walt Disney (Mitjans) — 127.6056 €  | 1set +7.8% · 1mes +14.5% · 1any +33.6%
+    F — Ford (Automoció) — 11.9393 €  | 1set +9.7% · 1mes +8.9% · 1any +10.9%
+    GE — General Electric (Indústria) — 337.2226 €  | 1set +8.5% · 1mes +15.7% · 1any +28.0%
+    GM — General Motors (Automoció) — 85.8414 €  | 1set +9.9% · 1mes +14.1% · 1any +23.0%
+    GOOGL — Alphabet (Google) (Tecnologia) — 274.286 €  | 1set +4.6% · 1mes +7.3% · 1any +3.3%
+    GS — Goldman Sachs (Finances) — 767.1037 €  | 1set +0.5% · 1mes +4.5% · 1any +3.4%
+    HD — Home Depot (Consum) — 311.2651 €  | 1set +0.7% · 1mes -3.3% · 1any +8.5%
+    IBM — IBM (Tecnologia) — 266.4388 €  | 1set +5.0% · 1mes +23.4% · 1any +5.5%
+    INTC — Intel (Semiconductors) — 53.4413 €  | 1set -2.6% · 1mes +6.4% · 1any +71.6%
+    JNJ — Johnson & Johnson (Salut) — 241.3709 €  | 1set +1.9% · 1mes -4.7% · 1any +39.9%
+    JPM — JPMorgan Chase (Finances) — 291.694 €  | 1set +3.5% · 1mes +0.4% · 1any +8.2%
+    KO — Coca-Cola (Consum) — 88.0888 €  | 1set +1.3% · 1mes -1.0% · 1any +51.6%
+    LLY — Eli Lilly (Salut) — 1263.9855 €  | 1set +1.8% · 1mes -2.0% · 1any +38.8%
+    LMT — Lockheed Martin (Defensa) — 585.0641 €  | 1set +7.2% · 1mes +9.5% · 1any +44.4%
+    MA — Mastercard (Finances) — 641.9047 €  | 1set +6.1% · 1mes +8.2% · 1any +31.7%
+    MCD — McDonald's (Consum) — 268.7798 €  | 1set +2.6% · 1mes +5.2% · 1any +5.3%
+    META — Meta (Facebook) (Tecnologia) — 690.0365 €  | 1set +4.7% · 1mes +27.8% · 1any +23.8%
+    MRK — Merck (Salut) — 130.0309 €  | 1set +0.7% · 1mes +0.9% · 1any +47.5%
+    MRNA — Moderna (Salut) — 234.9096 €  | 1set +3.6% · 1mes +12.7% · 1any +788.2%
+    MSFT — Microsoft (Tecnologia) — 436.9604 €  | 1set +6.2% · 1mes -3.9% · 1any +6.5%
+    NFLX — Netflix (Mitjans) — 61.4196 €  | 1set +8.4% · 1mes +13.8% · 1any -23.2%
+    NKE — Nike (Consum) — 31.1733 €  | 1set -2.1% · 1mes -3.7% · 1any -37.7%
+    NVDA — Nvidia (Semiconductors) — 132.8121 €  | 1set +2.9% · 1mes -6.6% · 1any -16.6%
+    ORCL — Oracle (Tecnologia) — 112.4075 €  | 1set -0.0% · 1mes +12.0% · 1any -31.3%
+    PEP — PepsiCo (Consum) — 132.9057 €  | 1set +4.0% · 1mes +2.7% · 1any +13.0%
+    PFE — Pfizer (Salut) — 25.0117 €  | 1set +2.7% · 1mes -4.1% · 1any +25.7%
+    PG — Procter & Gamble (Consum) — 165.2683 €  | 1set +2.6% · 1mes +4.6% · 1any +38.5%
+    PLTR — Palantir (Tecnologia) — 194.9246 €  | 1set +6.8% · 1mes +32.0% · 1any +24.6%
+    PYPL — PayPal (Finances) — 53.535 €  | 1set +5.4% · 1mes +4.3% · 1any +7.2%
+    QCOM — Qualcomm (Semiconductors) — 154.3778 €  | 1set -1.9% · 1mes +2.7% · 1any +7.1%
+    RTX — RTX (Raytheon) (Defensa) — 197.9399 €  | 1set +7.5% · 1mes +10.6% · 1any +28.3%
+    SBUX — Starbucks (Consum) — 99.8783 €  | 1set +3.7% · 1mes +2.5% · 1any +40.8%
+    T — AT&T (Telecomunicacions) — 22.886 €  | 1set +7.4% · 1mes +9.2% · 1any +14.0%
+    TSLA — Tesla (Automoció) — 368.4989 €  | 1set +4.6% · 1mes +4.5% · 1any -5.6%
+    UBER — Uber (Tecnologia) — 57.7489 €  | 1set +4.6% · 1mes -2.6% · 1any -16.6%
+    UNH — UnitedHealth (Salut) — 328.0738 €  | 1set +0.3% · 1mes +5.4% · 1any +20.6%
+    UPS — UPS (Logística) — 107.8097 €  | 1set +5.4% · 1mes +6.2% · 1any +35.4%
+    V — Visa (Finances) — 418.9624 €  | 1set +5.6% · 1mes +9.7% · 1any +40.2%
+    VZ — Verizon (Telecomunicacions) — 48.0288 €  | 1set +5.8% · 1mes +11.1% · 1any +49.0%
+    WMT — Walmart (Consum) — 116.7806 €  | 1set +3.8% · 1mes -3.5% · 1any +23.3%
+    XOM — ExxonMobil (Energia) — 149.9766 €  | 1set +6.7% · 1mes +3.4% · 1any +50.4%
+  · Espanya
+    AENA.MC — Aena (aeroports) (Indústria) — 28.38 €  | 1set +1.6% · 1mes +0.1% · 1any +25.1%
+    AMS.MC — Amadeus (Tecnologia) — 61.86 €  | 1set +0.1% · 1mes -0.1% · 1any +1.5%
+    BBVA.MC — BBVA (Finances) — 21.81 €  | 1set +4.3% · 1mes -0.2% · 1any +12.3%
+    ELE.MC — Endesa (Energia) — 44.59 €  | 1set +2.2% · 1mes +2.9% · 1any +49.7%
+    FER.MC — Ferrovial (Indústria) — 58.18 €  | 1set +3.9% · 1mes +8.4% · 1any +7.9%
+    IBE.MC — Iberdrola (Energia) — 23.88 €  | 1set +1.7% · 1mes +3.7% · 1any +32.5%
+    ITX.MC — Inditex (Zara) (Consum) — 59.28 €  | 1set +0.2% · 1mes +1.1% · 1any +8.7%
+    REP.MC — Repsol (Energia) — 28.27 €  | 1set +3.7% · 1mes +2.7% · 1any +82.2%
+    SAN.MC — Banco Santander (Finances) — 10.684 €  | 1set +4.2% · 1mes +2.3% · 1any +6.7%
+    TEF.MC — Telefónica (Telecomunicacions) — 3.737 €  | 1set +2.7% · 1mes +10.7% · 1any +11.6%
+  · França
+    AIR.PA — Airbus (Indústria) — 209.7 €  | 1set +5.1% · 1mes +8.2% · 1any +4.8%
+    BNP.PA — BNP Paribas (Finances) — 96.09 €  | 1set +4.1% · 1mes +6.0% · 1any +24.8%
+    CAP.PA — Capgemini (Tecnologia) — 129.55 €  | 1set +1.3% · 1mes +7.1% · 1any -5.0%
+    MC.PA — LVMH (Louis Vuitton) (Luxe) — 374.25 €  | 1set +1.7% · 1mes -5.4% · 1any -39.9%
+    OR.PA — L'Oréal (Consum) — 454.85 €  | 1set +0.7% · 1mes +2.2% · 1any +27.2%
+    RMS.PA — Hermès (Luxe) — 1210.5 €  | 1set +3.3% · 1mes -4.9% · 1any -41.9%
+    SAN.PA — Sanofi (Salut) — 101.22 €  | 1set +4.4% · 1mes +2.4% · 1any +29.8%
+    TTE.PA — TotalEnergies (Energia) — 79.62 €  | 1set +4.0% · 1mes +1.6% · 1any +46.9%
+  · Itàlia
+    ENI.MI — Eni (Energia) — 24.68 €  | 1set +6.4% · 1mes +5.9% · 1any +63.0%
+    ISP.MI — Intesa Sanpaolo (Finances) — 5.797 €  | 1set +4.5% · 1mes +5.5% · 1any +5.3%
+    RACE — Ferrari (Automoció) — 390.0084 €  | 1set +7.4% · 1mes +7.0% · 1any +23.7%
+    STLAM.MI — Stellantis (Automoció) — 2.978 €  | 1set +13.3% · 1mes -8.0% · 1any -68.5%
+  · Japó
+    6758.T — Sony (Tecnologia) — 24.3747 €  | 1set +0.2% · 1mes -3.5% · 1any +12.5%
+    7203.T — Toyota (Automoció) — 20.4475 €  | 1set +2.7% · 1mes +5.6% · 1any +15.6%
+  · Països Baixos
+    ADYEN.AS — Adyen (Finances) — 851.0 €  | 1set +4.1% · 1mes -2.0% · 1any -39.1%
+    ASML.AS — ASML (Semiconductors) — 1257.2 €  | 1set -4.9% · 1mes +7.6% · 1any +28.2%
+    PHIA.AS — Philips (Salut) — 27.24 €  | 1set +1.7% · 1mes +0.4% · 1any +22.4%
+  · Regne Unit
+    AZN.L — AstraZeneca (Salut) — 166.4593 €  | 1set +1.4% · 1mes -0.2% · 1any +5.5%
+    BP.L — BP (Energia) — 6.7189 €  | 1set +4.4% · 1mes +2.9% · 1any +37.2%
+    HSBA.L — HSBC (Finances) — 14.7201 €  | 1set +4.6% · 1mes +1.0% · 1any +10.0%
+    RIO.L — Rio Tinto (Mineria) — 72.6316 €  | 1set +2.1% · 1mes +9.7% · 1any +6.4%
+    SHEL.L — Shell (Energia) — 45.8852 €  | 1set +6.9% · 1mes +7.8% · 1any +47.7%
+    ULVR.L — Unilever (Consum) — 61.1364 €  | 1set +2.1% · 1mes +0.7% · 1any +9.6%
+  · Suïssa
+    NESN.SW — Nestlé (Consum) — 94.2508 €  | 1set +3.9% · 1mes -0.9% · 1any +15.7%
+    NOVN.SW — Novartis (Salut) — 142.2261 €  | 1set +2.4% · 1mes +1.7% · 1any +23.9%
+    UBSG.SW — UBS (Finances) — 41.2083 €  | 1set +3.5% · 1mes +2.6% · 1any +8.0%
+  · Taiwan
+    TSM — TSMC (xips Taiwan) (Semiconductors) — 325.9762 €  | 1set -2.5% · 1mes +2.2% · 1any +29.0%
+  · Xina
+    BABA — Alibaba (Consum) — 79.867 €  | 1set +2.0% · 1mes +2.7% · 1any -36.1%
+    NTES — NetEase (Mitjans) — 105.3844 €  | 1set +6.1% · 1mes +15.1% · 1any -8.6%
+    PDD — PDD (Temu) (Consum) — 84.3993 €  | 1set +4.4% · 1mes +5.6% · 1any -12.9%
+  · Índia
+    HDB — HDFC Bank (Finances) — 26.3695 €  | 1set -1.9% · 1mes +4.4% · 1any -14.5%
+    INFY — Infosys (Tecnologia) — 11.1715 €  | 1set +0.0% · 1mes -2.4% · 1any -27.0%
+
+FONS COTITZATS / ETFs (màxim 40% de la cartera per fons):
+  · Índexs principals
+    SPY — S&P 500 (SPDR) — 693.1642 €  | 1set +3.2% · 1mes +5.6% · 1any +20.0%
+    VOO — S&P 500 (Vanguard) — 637.4005 €  | 1set +3.3% · 1mes +5.6% · 1any +20.1%
+    IVV — S&P 500 (iShares Core) — 695.6457 €  | 1set +3.3% · 1mes +5.6% · 1any +20.0%
+    VTI — Mercat total EUA — 341.5301 €  | 1set +3.1% · 1mes +5.7% · 1any +20.3%
+    QQQ — Nasdaq 100 — 637.5503 €  | 1set +2.2% · 1mes +9.2% · 1any +21.6%
+    DIA — Dow Jones Industrial — 472.4506 €  | 1set +3.1% · 1mes +3.4% · 1any +16.5%
+    IWM — Russell 2000 (small caps) — 251.0254 €  | 1set +1.2% · 1mes +3.0% · 1any +19.6%
+    RSP — S&P 500 equiponderat — 203.9985 €  | 1set +2.8% · 1mes +4.4% · 1any +26.1%
+    VT — Mercat mundial total — 141.3241 €  | 1set +1.9% · 1mes +4.5% · 1any +18.2%
+    ACWI — Món desenvolupat i emergent — 142.2886 €  | 1set +3.0% · 1mes +5.5% · 1any +19.3%
+  · Tecnologia
+    XLK — Tecnologia EUA (S&P) — 156.9061 €  | 1set +1.4% · 1mes +9.2% · 1any +27.3%
+    VGT — Tecnologia (Vanguard) — 101.9852 €  | 1set +1.7% · 1mes +7.8% · 1any +26.4%
+    IGV — Programari EUA — 98.2021 €  | 1set +3.6% · 1mes +12.4% · 1any +7.7%
+    FDN — Internet EUA — 268.0026 €  | 1set +4.2% · 1mes +16.6% · 1any +16.1%
+    SKYY — Computació al núvol — 152.945 €  | 1set +5.3% · 1mes +16.9% · 1any +36.7%
+    CIBR — Ciberseguretat — 111.6209 €  | 1set +6.8% · 1mes +29.2% · 1any +81.8%
+    ARKK — Innovació disruptiva (ARK) — 72.2914 €  | 1set +2.9% · 1mes +16.9% · 1any +8.3%
+  · IA i semiconductors
+    SMH — Semiconductors (VanEck) — 420.1236 €  | 1set -4.0% · 1mes +7.7% · 1any +36.2%
+    SOXX — Semiconductors (iShares) — 132.7465 €  | 1set -4.7% · 1mes +12.8% · 1any +54.1%
+    BOTZ — Robòtica i IA (Global X) — 29.8623 €  | 1set +3.0% · 1mes +10.5% · 1any -3.9%
+    ROBO — Robòtica i automatització — 68.3116 €  | 1set +3.1% · 1mes +13.1% · 1any +15.6%
+    AIQ — Intel·ligència artificial — 56.0165 €  | 1set +2.8% · 1mes +13.7% · 1any +28.2%
+    ARKQ — Autonomia i robòtica (ARK) — 100.4869 €  | 1set +2.9% · 1mes +14.5% · 1any +1.9%
+  · Energia
+    XLE — Energia EUA — 58.1328 €  | 1set +6.5% · 1mes +5.6% · 1any +57.5%
+    XOP — Exploració de petroli i gas — 154.4339 €  | 1set +5.8% · 1mes +2.0% · 1any +46.6%
+    OIH — Serveis petroliers — 329.4878 €  | 1set +6.2% · 1mes +8.6% · 1any +39.9%
+    ICLN — Energies netes globals — 13.9994 €  | 1set +0.2% · 1mes +9.1% · 1any +0.5%
+    TAN — Energia solar — 36.0708 €  | 1set -0.0% · 1mes +14.2% · 1any -15.2%
+    FAN — Energia eòlica — 20.5825 €  | 1set +2.2% · 1mes +8.4% · 1any +19.2%
+    URA — Urani i energia nuclear — 28.7574 €  | 1any -22.9%
+  · Salut
+    XLV — Salut EUA — 169.941 €  | 1set +2.5% · 1mes +0.8% · 1any +30.6%
+    VHT — Sanitat (Vanguard) — 315.6194 €  | 1set +2.0% · 1mes +1.3% · 1any +30.3%
+    IBB — Biotecnologia (Nasdaq) — 207.9127 €  | 1set +0.1% · 1mes +3.4% · 1any +43.6%
+    XBI — Biotecnologia (S&P) — 147.1486 €  | 1set -2.1% · 1mes +2.4% · 1any +40.6%
+    IHI — Equipament mèdic — 53.9095 €  | 1set +3.4% · 1mes +2.6% · 1any +2.0%
+  · Renda fixa
+    TLT — Bons EUA 20+ anys — 74.6044 €  | 1set -0.8% · 1mes +0.7% · 1any +4.5%
+    IEF — Bons EUA 7-10 anys — 84.9611 €  | 1set -0.1% · 1mes +1.9% · 1any +7.9%
+    SHY — Bons EUA 1-3 anys — 75.9715 €  | 1set +0.0% · 1mes +2.3% · 1any +12.0%
+    BIL — Lletres del Tresor (1-3 mesos) — 85.5136 €  | 1set +0.1% · 1mes +2.6% · 1any +14.3%
+    AGG — Bons EUA agregats — 89.3248 €  | 1set -0.1% · 1mes +2.1% · 1any +9.4%
+    BND — Mercat total de bons EUA — 66.2609 €  | 1set -0.1% · 1mes +1.7% · 1any +9.0%
+    LQD — Bons corporatius de qualitat — 96.4884 €  | 1set +0.0% · 1mes +2.3% · 1any +7.6%
+    HYG — Bons d'alt rendiment — 71.5142 €  | 1set +0.7% · 1mes +3.2% · 1any +10.9%
+    TIP — Bons lligats a la inflació — 97.4998 €  | 1set -0.4% · 1mes +1.6% · 1any +8.8%
+    EMB — Deute de mercats emergents — 84.2401 €  | 1set +0.5% · 1mes +2.7% · 1any +8.4%
+    MUB — Bons municipals EUA — 95.2898 €  | 1set -0.8% · 1mes +0.5% · 1any +8.0%
+    GOVT — Bons del Tresor EUA — 20.6574 €  | 1set -0.0% · 1mes +2.0% · 1any +9.5%
+  · Mercats internacionals
+    VGK — Europa (Vanguard) — 80.1667 €  | 1set +2.7% · 1mes +3.2% · 1any +15.2%
+    EZU — Zona euro — 60.7173 €  | 1set +3.8% · 1mes +4.4% · 1any +13.6%
+    EWG — Alemanya — 38.6178 €  | 1set +5.1% · 1mes +5.2% · 1any +9.1%
+    EWQ — França — 40.1068 €  | 1set +4.6% · 1mes +4.9% · 1any +8.2%
+    EWU — Regne Unit — 43.5715 €  | 1set +3.9% · 1mes +4.9% · 1any +19.6%
+    EWJ — Japó — 84.1558 €  | 1set +1.7% · 1mes +6.4% · 1any +23.4%
+    MCHI — Xina (MSCI) — 44.5735 €  | 1set +2.9% · 1mes +5.7% · 1any -11.3%
+    FXI — Xina (grans empreses) — 29.75 €  | 1set +4.4% · 1mes +5.2% · 1any -6.5%
+    EWY — Corea del Sud — 118.6347 €  | 1set -1.6% · 1mes +12.0% · 1any +60.0%
+    EWT — Taiwan — 70.6527 €  | 1set -6.1% · 1mes +0.5% · 1any +44.8%
+    EEM — Mercats emergents (MSCI) — 53.4788 €  | 1set -0.8% · 1mes +4.4% · 1any +17.5%
+    VWO — Mercats emergents (Vanguard) — 49.19 €  | 1set -2.6% · 1mes +1.5% · 1any +8.4%
+    INDA — Índia — 48.6375 €  | 1set -2.0% · 1mes +0.6% · 1any +7.1%
+    EWZ — Brasil — 28.3922 €  | 1set +2.4% · 1mes +9.3% · 1any +11.4%
+    EWC — Canadà — 54.3965 €  | 1set +3.6% · 1mes +6.1% · 1any +19.4%
+  · Matèries primeres
+    DBC — Cistella de matèries primeres — 26.5006 €  | 1set -3.1% · 1mes -0.4% · 1any +38.8%
+    PDBC — Matèries primeres (optimitzat) — 10.0665 €  | 1set -0.2% · 1mes +2.8% · 1any +43.7%
+    GSG — Índex GSCI de matèries primeres — 29.7781 €  | 1set -0.5% · 1mes +1.5% · 1any +51.4%
+    USO — Petroli WTI — 127.3715 €  | 1set -0.0% · 1mes +2.6% · 1any +115.5%
+    BNO — Petroli Brent — 55.0707 €  | 1set +0.4% · 1mes +4.1% · 1any +127.8%
+    UNG — Gas natural — 9.4859 €  | 1set -1.5% · 1mes +0.3% · 1any -14.4%
+    DBA — Agricultura — 24.1502 €  | 1set -1.0% · 1mes +0.3% · 1any +10.9%
+    CPER — Coure — 30.6677 €  | 1set +0.3% · 1mes +3.0% · 1any +5.7%
+    DBB — Metalls industrials — 19.7397 €  | 1set -4.6% · 1mes -2.1% · 1any +3.5%
+  · Metalls preciosos
+    GLD — Or físic (SPDR) — 311.3026 €  | 1set -2.0% · 1mes +4.4% · 1any -8.0%
+    IAU — Or físic (iShares) — 63.8356 €  | 1set -2.0% · 1mes +4.4% · 1any -7.9%
+    SGOL — Or físic (abrdn) — 32.3345 €  | 1set -2.1% · 1mes +4.4% · 1any -7.8%
+    SLV — Plata física (iShares) — 35.8648 €  | 1set -2.6% · 1mes +6.2% · 1any -36.0%
+    SIVR — Plata física (abrdn) — 37.7376 €  | 1set -2.6% · 1mes +6.2% · 1any -35.9%
+    PPLT — Platí físic — 11.7146 €  | 1set +4.0% · 1mes +11.0% · 1any -28.4%
+    PALL — Pal·ladi físic — 15.788 €  | 1set +0.8% · 1mes +11.4% · 1any -38.5%
+    GDX — Mineres d'or — 72.7784 €  | 1set +1.6% · 1mes +12.5% · 1any +0.9%
+    GDXJ — Mineres d'or júnior — 88.5757 €  | 1set +0.8% · 1mes +14.9% · 1any -8.3%
+  · Immobiliari
+    VNQ — Immobiliari EUA (REITs) — 91.8063 €  | 1set +3.0% · 1mes +6.6% · 1any +25.9%
+    VNQI — Immobiliari internacional — 39.5636 €  | 1set +3.0% · 1mes +5.8% · 1any +5.2%
+    IYR — Immobiliari EUA (iShares) — 97.3125 €  | 1set +3.2% · 1mes +6.8% · 1any +24.4%
+    SCHH — REITs EUA (Schwab) — 22.5021 €  | 1set +3.0% · 1mes +6.5% · 1any +30.0%
+    REM — REITs hipotecaris — 14.9078 €  | 1set +4.3% · 1mes +4.9% · 1any -12.1%
+  · Dividends
+    VIG — Dividends creixents (Vanguard) — 229.5627 €  | 1set +3.0% · 1mes +3.9% · 1any +23.9%
+    VYM — Alt dividend (Vanguard) — 150.9692 €  | 1set +2.7% · 1mes +4.7% · 1any +25.1%
+    SCHD — Dividends de qualitat (Schwab) — 32.606 €  | 1set +3.3% · 1mes +2.8% · 1any +43.6%
+    DVY — Dividends selectes (iShares) — 143.9367 €  | 1set +3.5% · 1mes +0.5% · 1any +23.6%
+    HDV — Alt dividend (iShares) — 28.4484 €  | 1set +4.0% · 1mes +2.9% · 1any +41.5%
+    SDY — Aristòcrates del dividend (SPDR) — 149.4241 €  | 1set +2.8% · 1mes +1.7% · 1any +28.7%
+    NOBL — Aristòcrates del dividend (S&P) — 55.0894 €  | 1set +2.6% · 1mes +0.6% · 1any +26.4%
+    DGRO — Creixement de dividends — 74.3796 €  | 1set +3.2% · 1mes +3.2% · 1any +27.7%
+  · Defensius
+    USMV — Mínima volatilitat EUA — 96.657 €  | 1set +3.1% · 1mes +4.9% · 1any +21.5%
+    SPLV — Baixa volatilitat S&P 500 — 71.4674 €  | 1set +3.1% · 1mes +1.0% · 1any +19.7%
+    QUAL — Factor qualitat (MSCI) — 51.1003 €  | 1set +3.0% · 1mes +3.5% · 1any +21.2%
+    SPHD — Alt dividend i baixa volatilitat — 48.3472 €  | 1set +3.3% · 1mes +1.9% · 1any +23.9%
+    XLP — Consum bàsic EUA — 83.3505 €  | 1set +2.1% · 1mes -0.0% · 1any +29.1%
+    XLU — Serveis públics (utilities) — 40.9121 €  | 1set +3.1% · 1mes +3.7% · 1any +15.7%
+  · Sectors EUA
+    XLF — Banca i finances EUA — 52.533 €  | 1set +3.8% · 1mes +2.6% · 1any +13.6%
+    XLY — Consum discrecional EUA — 111.443 €  | 1set +3.4% · 1mes +3.5% · 1any +9.5%
+    XLI — Indústria EUA — 158.8726 €  | 1set +4.0% · 1mes +7.6% · 1any +20.6%
+    XLB — Materials EUA — 46.568 €  | 1set +3.4% · 1mes +2.1% · 1any +22.4%
+    XLRE — Immobiliari EUA (sector S&P) — 42.298 €  | 1set +3.1% · 1mes +7.2% · 1any +26.8%
+    XLC — Serveis de comunicació EUA — 110.5253 €  | 1set +6.5% · 1mes +15.9% · 1any +11.8%
+    KBE — Bancs EUA — 53.8814 €  | 1set +1.7% · 1mes -7.3% · 1any +5.4%
+    ITA — Aeroespacial i defensa — 71.0272 €  | 1set +6.1% · 1mes +14.0% · 1any +16.1%
+    JETS — Aerolínies — 26.4538 €  | 1set +3.0% · 1mes +2.1% · 1any +11.5%
+
+CONTEXT DE MERCAT:
+  VIX (índex de la por): 17.17
+  Bo EUA 10 anys (%): 5.028
+  EUR/USD: 1.0679
+
+ELS 10 TITULARS MÉS IMPORTANTS DE LA SETMANA:
+  1. From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026
+  2. Trump says U.S. launched a ‘precision strike’ against Cuba
+  3. Liquidity is not everything in markets
+  4. Visa, Mastercard report strongest U.S. holiday retail sales since 2022
+  5. Five things to watch in markets in the week ahead
+  6. Experian Health joins MEDITECH Alliance to integrate revenue cycle tools
+  7. ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
+  8. Cómo puede afectar a los mercados el ataque de EEUU contra Cuba
+  9. Japan’s megabanks are betting billions on India’s credit boom
+  10. The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
+  11. Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market
+  12. Why is Royal Caribbean stock sliding today?
+
+LA TEVA TASCA: analitza-ho tot i pren la teva decisió. Respon NOMÉS amb el JSON.
